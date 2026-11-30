@@ -4067,6 +4067,20 @@
             secara otomatis oleh sistem.
           </p>
 
+          <div class="info-box info">
+            <i class="fas fa-info-circle"></i>
+            <div>
+              Nomor Virtual Account <strong>digenerate otomatis oleh
+              sistem</strong> di halaman pembayaran — setiap kali contact
+              memilih metode <strong>Virtual Account</strong>, sistem
+              menerbitkan nomor VA baru dengan masa berlaku
+              <strong>1 × 24 jam</strong>.
+              <strong>Admin backoffice tidak memiliki fasilitas untuk
+              mengenerate ulang nomor VA baru</strong>; nomor VA hanya dapat
+              dibuat melalui alur pembayaran yang dilakukan contact.
+            </div>
+          </div>
+
           <h4><i class="fas fa-sign-in-alt"></i> Langkah-langkah</h4>
           <ul class="steps">
             <li class="step-item">
@@ -4087,7 +4101,8 @@
               <span class="step-number">3</span>
               <div class="step-text">
                 Sistem akan <strong>mengenerate</strong> nomor Virtual Account
-                khusus untuk transaksi Anda.
+                khusus untuk transaksi Anda, dengan masa berlaku
+                <strong>1 × 24 jam</strong>.
               </div>
             </li>
           </ul>
@@ -4152,6 +4167,25 @@
               Setelah pembayaran terkonfirmasi, status booking akan berubah dan
               proses selanjutnya (issued tiket) akan diproses oleh sistem
               KATRINA.
+            </p>
+          </div>
+
+          <div class="callout callout-orange">
+            <div class="callout-title">
+              <i class="fas fa-clock"></i> Jika Virtual Account Expired
+            </div>
+            <p>
+              Masa berlaku Virtual Account adalah <strong>1 × 24 jam</strong>.
+              Jika habis sebelum pembayaran dilakukan, nomor VA baru
+              <strong>tidak dapat dibuat oleh admin backoffice</strong> —
+              contact perlu <strong>mengulang proses pembayaran</strong> di
+              halaman payment, yaitu memilih ulang metode
+              <strong>Virtual Account</strong> agar sistem men-generate nomor
+              VA baru, atau memilih metode pembayaran lain selama
+              pembayarannya belum diproses. Admin backoffice hanya dapat
+              memantau status pembayaran dan membantu eskalasi ke tim
+              terkait. Detail penanganan tersedia di
+              <a href="#bab5-3">5.3 Kendala &amp; Kegagalan</a>.
             </p>
           </div>
 
@@ -5414,9 +5448,20 @@
               <strong>Virtual Account Expired</strong>
               <p>
                 Masa berlaku Virtual Account (1x24 jam) telah habis sebelum
-                pembayaran dilakukan. <strong>Penanganan:</strong> Admin
-                backoffice dapat mengenerate ulang nomor Virtual Account baru
-                atau mengubah metode pembayaran.
+                pembayaran dilakukan. <strong>Penanganan:</strong> Nomor VA
+                baru <strong>digenerate otomatis oleh sistem</strong> di
+                halaman pembayaran — contact perlu mengulang proses
+                pembayaran (memilih ulang metode
+                <strong>Virtual Account</strong>) atau memilih metode
+                pembayaran lain selama pembayarannya belum diproses.
+              </p>
+              <p style="margin-top: 8px; font-size: 12px; color: var(--text-muted)">
+                ⚠️ <strong>Catatan:</strong> Admin backoffice
+                <strong>tidak dapat mengenerate ulang nomor Virtual Account
+                baru</strong> dari backoffice. Peran admin terbatas pada
+                monitoring status pembayaran serta pendampingan/eskalasi ke
+                tim terkait bila contact belum berhasil menyelesaikan
+                pembayaran.
               </p>
             </div>
           </div>
@@ -5486,8 +5531,8 @@
             </li>
             <li>
               <strong>Tindak Lanjut</strong> — Lakukan tindakan sesuai jenis
-              kendala (generate ulang VA, hubungi KATRINA, terbitkan ulang
-              invoice, dll.).
+              kendala (dampingi contact mengulang proses pembayaran VA,
+              hubungi KATRINA, terbitkan ulang invoice, dll.).
             </li>
             <li>
               <strong>Konfirmasi</strong> — Pastikan masalah telah terselesaikan
@@ -5514,6 +5559,29 @@
             <p>
               Ya, selama pembayaran belum diproses, Anda dapat mengganti metode
               pembayaran kapan saja.
+            </p>
+          </div>
+
+          <div class="callout info">
+            <strong
+              style="
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                margin-bottom: 8px;
+                color: var(--primary);
+              "
+              ><i class="fas fa-question-circle"></i> Apakah admin backoffice
+              bisa mengenerate ulang nomor Virtual Account baru?</strong
+            >
+            <p>
+              Tidak. Nomor Virtual Account hanya dapat dibuat oleh
+              <strong>sistem secara otomatis</strong> di halaman pembayaran
+              saat contact memilih metode
+              <strong>Virtual Account</strong>. Backoffice tidak menyediakan
+              tombol generate VA — admin hanya dapat memantau status
+              pembayaran dan membantu contact mengulang proses pembayaran
+              melalui halaman payment.
             </p>
           </div>
 
@@ -5580,10 +5648,10 @@
           <p>
             <i class="fas fa-plane" style="color: var(--primary)"></i>
             <strong>Manual Book Flight Payment &amp; Booking — ALVIS x Panorama
-            JTB</strong> &mdash; v1.1
+            JTB</strong> &mdash; v1.2
           </p>
           <p style="margin-top: 4px">
-            Terakhir diperbarui: <strong>14 Oktober 2026</strong> &middot;
+            Terakhir diperbarui: <strong>30 November 2026</strong> &middot;
             &copy; 2026 ALVIS &amp; Panorama JTB.
           </p>
         </footer>
