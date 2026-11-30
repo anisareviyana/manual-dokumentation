@@ -5065,21 +5065,6 @@
             berikutnya jika tidak berhasil.
           </p>
 
-          <div class="callout callout-orange">
-            <div class="callout-title">
-              <i class="fas fa-ban"></i> Fitur Replace Dihentikan
-            </div>
-            <p>
-              Dulu tersedia opsi <strong>Replace</strong> (membuat transaksi
-              baru di KATRINA dengan journey &amp; pax yang sama). Fitur ini
-              kini <strong>ditiadakan</strong> karena berisiko tinggi
-              menyebabkan kesalahan input pada data perjalanan dan data
-              penumpang. <strong>Mitigasi transaksi gagal issued hanya dapat
-              dilakukan melalui Sync</strong>, lalu Update Payment Status
-              sebagai opsi terakhir.
-            </p>
-          </div>
-
           <h4>Urutan Mitigasi (Fallback Chain)</h4>
           <div class="flowchart" style="margin-bottom: 20px">
             <div class="flow-step" style="border-left-color: var(--danger)">
@@ -5148,17 +5133,9 @@
             </div>
             <div class="img-caption">
               <strong>Gambar 5.1b:</strong> Halaman detail transaksi
-              dengan status <strong>Failed Issued</strong>.
-              <em
-                >Catatan: gambar ini merupakan referensi tampilan
-                <strong>sebelum</strong> fitur Replace dinonaktifkan —
-                pada tampilan terbaru tombol
-                <strong>Replace</strong> tidak lagi tersedia, sehingga
-                mitigasi hanya dilakukan melalui
-                <strong>Sync</strong> (Opsi 1) →
-                <strong>Update Payment Status</strong> (Opsi 2, last
-                resort).</em
-              >
+              dengan status <strong>Failed Issued</strong>. Pada halaman ini
+              tersedia tombol mitigasi <strong>Sync</strong> (Opsi 1) dan
+              <strong>Update Payment Status</strong> (Opsi 2, last resort).
             </div>
           </div>
 
@@ -5178,36 +5155,6 @@
               <p style="margin-top: 8px; font-size: 12px; color: var(--text-muted)">
                 ✅ <strong>Use case:</strong> Masalah bersifat sistemik
                 dan bisa diselesaikan dengan retry dari sisi KATRINA.
-              </p>
-            </div>
-          </div>
-
-          <div
-            class="step-card"
-            style="border-left-color: var(--text-muted); opacity: 0.75"
-          >
-            <div class="step-number"><i class="fas fa-ban"></i></div>
-            <div class="step-content">
-              <strong
-                >Opsi 2 (Dulu): Replace — Fitur Dihentikan</strong
-              >
-              <p>
-                Dulu tersedia saat transaksi <strong>tidak dapat
-                di-issued manual</strong> di KATRINA, dengan membuat
-                <strong>transaksi baru</strong> di KATRINA yang memiliki
-                journey, jumlah penumpang, dan nama penumpang sama dengan
-                transaksi sebelumnya. Fitur ini kini <strong>ditiadakan
-                karena berisiko tinggi menyebabkan kesalahan input</strong>
-                pada data perjalanan dan data penumpang.
-              </p>
-              <p style="margin-top: 8px; font-size: 12px; color: var(--text-muted)">
-                🚫 <strong>Catatan:</strong> Tombol
-                <strong>Replace</strong> tidak lagi tersedia di halaman
-                detail transaksi. Admin <strong>tidak boleh membuat
-                transaksi baru secara manual</strong> untuk menggantikan
-                transaksi gagal issued — gunakan
-                <strong>Sync</strong>, dan bila tetap gagal gunakan
-                <strong>Update Payment Status</strong> sebagai opsi terakhir.
               </p>
             </div>
           </div>
@@ -5235,11 +5182,9 @@
             <div class="callout-title">✅ Best Practice</div>
             <p>
               Selalu coba opsi mitigasi secara berurutan:
-              <strong>Sync → Update Payment Status</strong>. Hindari
-              membuat transaksi baru secara manual untuk menggantikan
-              transaksi gagal issued — mitigasi hanya dilakukan melalui
-              <strong>Sync</strong>. Dokumentasikan hasil tiap aksi yang
-              dijalankan untuk audit trail internal.
+              <strong>Sync → Update Payment Status</strong>.
+              Dokumentasikan hasil tiap aksi yang dijalankan untuk audit
+              trail internal.
             </p>
           </div>
 
@@ -5656,7 +5601,7 @@
           <p>
             <i class="fas fa-plane" style="color: var(--primary)"></i>
             <strong>Manual Book Flight Payment &amp; Booking — ALVIS x Panorama
-            JTB</strong> &mdash; v1.3
+            JTB</strong> &mdash; v1.4
           </p>
           <p style="margin-top: 4px">
             Terakhir diperbarui: <strong>30 November 2026</strong> &middot;
