@@ -3931,6 +3931,9 @@
           <a href="#bab3-3"
             ><span class="chapter-num">3.3</span> Cek Harian</a
           >
+          <a href="#bab3-4"
+            ><span class="chapter-num">3.4</span> Halaman Detail</a
+          >
         </div>
         <div class="nav-section">Penanganan</div>
         <a href="#bab4"
@@ -4676,6 +4679,179 @@
               terbit di backoffice sama dengan rekap KATRINA.
             </li>
           </ul>
+
+          <hr />
+
+          <h3 id="bab3-4">
+            <i class="fas fa-file-circle"></i> 3.4 Halaman Detail Transaksi
+          </h3>
+          <p>
+            Halaman detail transaksi dibuka dari daftar transaksi dengan klik
+            ikon <strong>mata</strong>. Di sinilah seluruh informasi transaksi
+            dikumpulkan — dan di sinilah semua tombol tindakan penanganan
+            berada.
+          </p>
+
+          <div
+            class="img-container"
+            style="max-width: 980px; margin: 1.5rem auto"
+          >
+            <img
+              src="https://firebasestorage.googleapis.com/v0/b/dev-alvis.appspot.com/o/documentation%2Fmanual-book-bo-product-v2%2FFlight%20Transaction%20Detail.png?alt=media&token=aabfa138-3f1d-40c8-9033-832896d3edf0"
+              alt="Halaman detail transaksi flight"
+              style="width: 100%; height: auto; display: block; border: 1px solid var(--border); border-radius: 10px"
+            />
+            <div class="img-caption">
+              <strong>Gambar 3.3:</strong> Halaman detail transaksi. Penomoran
+              pada gambar menunjukkan bagian-bagian halaman yang perlu
+              dipahami admin. Penjelasan tiap bagian bernomor ada di tabel
+              di bawah.
+            </div>
+          </div>
+
+          <table class="matrix">
+            <thead>
+              <tr>
+                <th style="width: 8%">#</th>
+                <th style="width: 24%">Bagian halaman</th>
+                <th style="width: 36%">Isinya</th>
+                <th>Gunanya buat admin</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>1</strong></td>
+                <td>
+                  <strong>Kartu status transaksi</strong>
+                </td>
+                <td>
+                  Muncul <strong>hanya bila ada kendala</strong> — Failed
+                  Issued, Failed Book, Invoice Not Generated, atau CSR No Not
+                  Generated
+                </td>
+                <td>
+                  Penanda bahwa transaksi ini perlu ditangani, sekaligus
+                  memberi tahu tindakan apa yang harus dijalankan
+                </td>
+              </tr>
+              <tr>
+                <td><strong>2</strong></td>
+                <td>
+                  <strong>Informasi Pesanan</strong>
+                </td>
+                <td>
+                  Nomor order, batas booking, asal booking, status e-ticket,
+                  Nomor Invoice, dan CSR No
+                </td>
+                <td>
+                  Sumber data pemesanan. Di sinilah tombol
+                  <strong>Generate Invoice</strong>,
+                  <strong>Kirim E-ticket</strong>, dan
+                  <strong>Edit Payload</strong> berada
+                </td>
+              </tr>
+              <tr>
+                <td><strong>3</strong></td>
+                <td>
+                  <strong>Detail Pembayaran &amp; Kontak</strong>
+                </td>
+                <td>
+                  Referensi dan batas pembayaran, status pembayaran, total
+                  biaya, nama customer, employee/booker, dan branch
+                </td>
+                <td>
+                  Tempat tombol <strong>Update Payment Status</strong> —
+                  dipakai saat mengubah status pembayaran menjadi proses
+                  refund
+                </td>
+              </tr>
+              <tr>
+                <td><strong>4</strong></td>
+                <td>
+                  <strong>Detail Perjalanan</strong>
+                </td>
+                <td>
+                  Maskapai dan penerbangan, rute &amp; waktu, status tiket,
+                  serta tombol <strong>Status History</strong>
+                </td>
+                <td>
+                  Memastikan maskapai, rute, dan jadwal sesuai dengan
+                  pemesanan
+                </td>
+              </tr>
+              <tr>
+                <td><strong>5</strong></td>
+                <td>
+                  <strong>Contact Detail</strong>
+                </td>
+                <td>Nama lengkap, nomor telepon, dan email</td>
+                <td>
+                  Data untuk menghubungi tamu bila perlu
+                </td>
+              </tr>
+              <tr>
+                <td><strong>6</strong></td>
+                <td>
+                  <strong>Pax Detail</strong>
+                </td>
+                <td>
+                  Sapaan, nama depan dan belakang, tipe penumpang, tanggal
+                  lahir, serta data identitas
+                </td>
+                <td>
+                  Memastikan data penumpang benar dan sesuai dokumen perjalanan
+                </td>
+              </tr>
+              <tr>
+                <td><strong>7</strong></td>
+                <td>
+                  <strong>Feedback</strong>
+                </td>
+                <td>
+                  Rating dan catatan dari tamu — diisi tamu sendiri melalui
+                  ALVIS Mobile Apps setelah perjalanan selesai
+                </td>
+                <td>
+                  Membaca keluhan tamu atas perjalanan yang sudah lewat
+                </td>
+              </tr>
+              <tr>
+                <td><strong>8</strong></td>
+                <td>
+                  <strong>Payment Status History</strong>
+                </td>
+                <td>
+                  Riwayat perubahan status pembayaran: dari status apa ke
+                  status apa, kapan berubah, siapa yang mengubah, dan
+                  alasannya
+                </td>
+                <td>
+                  Melacak sejak kapan transaksi bermasalah dan sudah
+                  ditangani siapa
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="info-box warning">
+            <i class="fas fa-exclamation-triangle"></i>
+            <div>
+              <strong>Kartu status (nomor 1) adalah yang paling penting.</strong>
+              Kartu ini tidak muncul pada transaksi yang berjalan normal —
+              jadi setiap kali terlihat, berarti ada yang perlu
+              ditangani admin. Tindakan penanganannya dijelaskan di
+              <a href="#bab4">Bab 4</a>.
+            </div>
+          </div>
+
+          <p>
+            Riwayat status pembayaran pada nomor 8 biasanya membaca seperti
+            ini: <code>WAITING FOR PAYMENT</code> → <code>WAITING FOR
+            CONFIRMATION</code> → <code>PAID</code>. Status
+            <em>waiting for confirmation</em> berarti pembayaran sudah masuk,
+            tetapi belum terkonfirmasi —
+            admin menunggu konfirmasi dari sistem pembayaran.
+          </p>
         </section>
 
         <!-- ================================================================
@@ -4721,7 +4897,7 @@
               <tr>
                 <td>CSR Number tidak terbit</td>
                 <td><span class="ui-label">Generate CSR Number</span></td>
-                <td>Nomor CSR muncul di tab Dokumen</td>
+                <td>Nomor CSR muncul di kartu Informasi Pesanan</td>
                 <td>Laporkan ke tim sistem</td>
               </tr>
               <tr>
@@ -4867,7 +5043,8 @@
             <li>
               <strong>Klik <span class="ui-label">Sync</span></strong>
               <p>
-                Tombol ada di bagian atas halaman detail transaksi. Tunggu
+                Tombol muncul di bagian atas halaman detail transaksi,
+                bersamaan dengan peringatan <em>Failed Issued</em>. Tunggu
                 sampai status terbaru muncul.
               </p>
             </li>
@@ -4882,9 +5059,10 @@
             <li>
               <strong>Klik <span class="ui-label">Update Payment Status</span></strong>
               <p>
-                Ubah status <code>paid</code> menjadi
-                <code>processing refund</code>, lalu teruskan ke tim finance
-                untuk pengembalian dana ke tamu.
+                Tombolnya ada di kartu
+                <strong>Detail Pembayaran &amp; Kontak</strong>. Ubah status
+                <code>paid</code> menjadi <code>processing refund</code>, lalu
+                teruskan ke tim finance untuk pengembalian dana ke tamu.
               </p>
             </li>
           </ol>
@@ -4989,16 +5167,18 @@
             <li>
               <strong>Klik <span class="ui-label">Generate CSR Number</span></strong>
               <p>
-                Tombol ada di tab <strong>Dokumen</strong>. Tunggu sampai
-                proses selesai.
+                Tombol ada di kartu <strong>Informasi Pesanan</strong>, di
+                sebelah angka <strong>CSR No</strong>. Tunggu sampai proses
+                selesai.
               </p>
             </li>
             <li>
               <strong>Periksa nomornya</strong>
               <p>
-                Nomor CSR harus muncul di tab Dokumen. Kalau tetap kosong,
-                laporkan ke tim sistem dengan kode transaksi dan waktu
-                percobaan.
+                Nomor CSR harus muncul di kartu <strong>Informasi
+                Pesanan</strong>, dan peringatan di atas halaman hilang
+                sendiri. Kalau tetap kosong, laporkan ke tim sistem dengan
+                Order No dan waktu percobaan.
               </p>
             </li>
           </ol>
@@ -5014,10 +5194,12 @@
             <span class="bo-pill warning">Target respons: ≤ 30 menit</span>
           </div>
           <p>
-            <strong>Kapan muncul:</strong> tiket sudah terbit, tetapi
-            dokumen <strong>invoice</strong> belum ada. Penyebab yang sering
-            terjadi: gangguan layanan pembuatan dokumen, atau data tagihan
-            belum lengkap.
+            <strong>Kapan muncul:</strong> tiket sudah terbit dan CSR
+            Number sudah ada, tetapi dokumen <strong>invoice</strong> belum
+            ada. Di bagian atas halaman muncul peringatan
+            <em>Invoice Not Generated</em>. Penyebab yang sering terjadi:
+            gangguan layanan pembuatan dokumen, atau data tagihan belum
+            lengkap.
           </p>
 
           <div class="block-label"
@@ -5027,23 +5209,25 @@
             <li>
               <strong>Cek transaksi yang dipilih</strong>
               <p>
-                Cocokkan kode booking dengan data tamu, agar tidak salah
-                transaksi.
+                Cocokkan <strong>Order No</strong> dengan data tamu, agar tidak
+                salah transaksi. Lihat juga <a href="#bab3-4">Gambar 3.3</a>
+                untuk tampilan halaman detailnya.
               </p>
             </li>
             <li>
               <strong>Klik <span class="ui-label">Generate Invoice</span></strong>
               <p>
-                Tombol ada di tab <strong>Dokumen</strong>, bersebelahan
-                dengan tombol Generate CSR Number. Keduanya tidak bergantung
-                satu sama lain.
+                Tombol ada di kartu <strong>Informasi Pesanan</strong> —
+                versi kecil di sebelah angka <strong>Nomor Invoice</strong>,
+                dan versi besar di bawah kartu itu. Pilih salah satu.
               </p>
             </li>
             <li>
-              <strong>Unduh dan periksa</strong>
+              <strong>Periksa dan unduh</strong>
               <p>
-                Pastikan nama penumpang, rute, dan nominal di invoice sudah
-                benar sebelum dikirimkan ke tamu.
+                Angka <strong>Nomor Invoice</strong> akan terisi dan
+                peringatan di atas halaman hilang. Pastikan nama penumpang,
+                rute, dan nominal sudah benar sebelum dikirimkan ke tamu.
               </p>
             </li>
           </ol>
@@ -5051,8 +5235,9 @@
           <div class="callout callout-success-custom">
             <div class="callout-title">✅ Selesai kalau</div>
             <p>
-              Nomor invoice muncul dan berkas PDF bisa diunduh. Kalau tetap
-              kosong, laporkan ke tim sistem.
+              Angka <strong>Nomor Invoice</strong> terisi, peringatan
+              <em>Invoice Not Generated</em> hilang, dan berkas PDF bisa
+              diunduh. Kalau tetap kosong, laporkan ke tim sistem.
             </p>
           </div>
 
@@ -5094,8 +5279,9 @@
             <li>
               <strong>Buat invoice</strong>
               <p>
-                Klik <span class="ui-label">Generate Invoice</span>, lalu
-                unduh kedua dokumen.
+                Klik <span class="ui-label">Generate Invoice</span> di kartu
+                <strong>Informasi Pesanan</strong>, lalu unduh kedua
+                dokumen.
               </p>
             </li>
           </ol>
@@ -5373,9 +5559,10 @@
             <li>
               <strong>Klik <span class="ui-label">Update Payment Status</span></strong>
               <p>
-                Ubah status <code>paid</code> menjadi
-                <code>processing refund</code>, lalu teruskan ke tim finance
-                untuk pengembalian dana ke tamu.
+                Tombolnya ada di kartu
+                <strong>Detail Pembayaran &amp; Kontak</strong>. Ubah status
+                <code>paid</code> menjadi <code>processing refund</code>, lalu
+                teruskan ke tim finance untuk pengembalian dana ke tamu.
               </p>
             </li>
           </ol>
