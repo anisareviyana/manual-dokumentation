@@ -3435,6 +3435,29 @@
       .bo-rail-item.active i {
         color: #fff;
       }
+      .bo-rail-group {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 12px 8px 5px;
+        margin-top: 4px;
+        font-size: 9.5px;
+        font-weight: 700;
+        letter-spacing: 0.07em;
+        text-transform: uppercase;
+        color: rgba(255, 255, 255, 0.42);
+      }
+      .bo-rail-group i {
+        font-size: 9px;
+        margin-left: auto;
+      }
+      .bo-rail-item.sub {
+        padding-left: 24px;
+        font-size: 11.5px;
+      }
+      .bo-rail-item.sub i {
+        font-size: 7px;
+      }
       .bo-rail-sep {
         background: rgba(255, 255, 255, 0.12);
       }
@@ -4118,179 +4141,16 @@
             class="img-container"
             style="max-width: 980px; margin: 1.5rem auto"
           >
-            <span class="mockup-note"
-              ><i class="fas fa-screwdriver-wrench"></i> Mockup tampilan baru —
-              ganti dengan screenshot resmi</span
-            >
-            <div class="bo-window" data-slot="bo-01-shell">
-              <div class="bo-topbar">
-                <div class="bo-brand">
-                  <i class="fas fa-bars"></i> BO Web V2 <span>Panorama JTB</span>
-                </div>
-                <div class="bo-crumb">
-                  <span>Flight</span><i class="fas fa-chevron-right"></i>
-                  <strong>Dashboard</strong>
-                </div>
-                <div class="bo-user">
-                  <i class="fas fa-user-circle"></i> admin.backoffice
-                  <i class="fas fa-chevron-down"></i>
-                </div>
-              </div>
-              <div class="bo-body">
-                <div class="bo-rail">
-                  <div class="bo-rail-brand">
-                    <i class="fas fa-plane"></i>
-                    <div>
-                      <strong>BO Web V2</strong>
-                      <small>Panorama JTB</small>
-                    </div>
-                  </div>
-                  <h6>Flight</h6>
-                  <div class="bo-rail-item active">
-                    <i class="fas fa-th-large"></i> Dashboard
-                  </div>
-                  <div class="bo-rail-item">
-                    <i class="fas fa-list"></i> Transaction
-                  </div>
-                  <div class="bo-rail-item">
-                    <i class="fas fa-list"></i> Katrina Transaction
-                  </div>
-                  <div class="bo-rail-item">
-                    <i class="fas fa-hourglass"></i> Waiting for Confirmation
-                  </div>
-                  <div class="bo-rail-item">
-                    <i class="fas fa-eye"></i> Monitoring
-                  </div>
-                  <div class="bo-rail-sep"></div>
-                  <h6>Hotel</h6>
-                  <div class="bo-rail-item">
-                    <i class="fas fa-th-large"></i> Dashboard
-                  </div>
-                  <div class="bo-rail-item">
-                    <i class="fas fa-list"></i> Hotel Transaction
-                  </div>
-                  <div class="bo-rail-sep"></div>
-                  <h6>Train</h6>
-                  <div class="bo-rail-item">
-                    <i class="fas fa-th-large"></i> Dashboard
-                  </div>
-                  <div class="bo-rail-item">
-                    <i class="fas fa-list"></i> Train Transaction
-                  </div>
-                  <div class="bo-rail-sep"></div>
-                  <h6>Payment</h6>
-                  <div class="bo-rail-item">
-                    <i class="fas fa-th-large"></i> Dashboard
-                  </div>
-                  <div class="bo-rail-item">
-                    <i class="fas fa-credit-card"></i> Flight Payment
-                  </div>
-                  <div class="bo-rail-user">
-                    <span class="bo-avatar">AR</span>
-                    <div>
-                      <strong>Anisa Reviyana Sakti</strong>
-                      <small>Admin Backoffice</small>
-                    </div>
-                  </div>
-                </div>
-                <div class="bo-main">
-                  <div style="margin-bottom: 14px">
-                    <strong
-                      style="font-size: 17px; color: var(--text); display: block"
-                      >Flight Product Summary</strong
-                    >
-                    <span style="font-size: 11px; color: var(--text-muted)"
-                      >Bookings, trips and top sellers for the selected
-                      period.</span
-                    >
-                  </div>
-                  <div class="bo-filter">
-                    <div class="bo-filter-grid">
-                      <div>
-                        <span class="bo-label">Book Source</span>
-                        <div class="bo-input">
-                          All <i class="fas fa-chevron-down caret"></i>
-                        </div>
-                      </div>
-                      <div>
-                        <span class="bo-label">Booking Date From</span>
-                        <div class="bo-input">
-                          <i class="fas fa-calendar"></i> 01 Dec 2026
-                        </div>
-                      </div>
-                      <div>
-                        <span class="bo-label">Booking Date To</span>
-                        <div class="bo-input">
-                          <i class="fas fa-calendar"></i> 02 Dec 2026
-                        </div>
-                      </div>
-                      <span class="bo-btn primary"
-                        ><i class="fas fa-search"></i> Search</span
-                      >
-                    </div>
-                  </div>
-                  <div class="bo-kpis">
-                    <div class="bo-kpi"><span class="bo-kpi-icon blue"><i class="fas fa-chart-line"></i></span><div><div class="bo-kpi-label">Total Transactions</div><div class="bo-kpi-value">5</div></div><i class="fas fa-chevron-right bo-kpi-chev"></i></div><div class="bo-kpi"><span class="bo-kpi-icon red"><i class="fas fa-plane"></i></span><div><div class="bo-kpi-label">Past Trip</div><div class="bo-kpi-value">0</div></div><i class="fas fa-chevron-right bo-kpi-chev"></i></div><div class="bo-kpi"><span class="bo-kpi-icon green"><i class="fas fa-calendar-check"></i></span><div><div class="bo-kpi-label">On Going</div><div class="bo-kpi-value">0</div></div><i class="fas fa-chevron-right bo-kpi-chev"></i></div><div class="bo-kpi"><span class="bo-kpi-icon amber"><i class="fas fa-plane-departure"></i></span><div><div class="bo-kpi-label">Upcoming</div><div class="bo-kpi-value">5</div></div><i class="fas fa-chevron-right bo-kpi-chev"></i></div>
-                  </div>
-                  <div
-                    style="
-                      display: grid;
-                      grid-template-columns: 1.35fr 1fr;
-                      gap: 12px;
-                    "
-                  >
-                    <div class="bo-chart">
-                      <div class="bo-chart-head">
-                        <strong>Flight Transaction</strong>
-                        <span>Transactions per month, this year vs last year</span>
-                      </div>
-                      <div class="bo-bars">
-                        <div class="bo-bar-group"><div class="bo-bar" style="height:56%"></div><div class="bo-bar alt" style="height:3%"></div></div><div class="bo-bar-group"><div class="bo-bar" style="height:74%"></div><div class="bo-bar alt" style="height:4%"></div></div><div class="bo-bar-group"><div class="bo-bar" style="height:62%"></div><div class="bo-bar alt" style="height:4%"></div></div><div class="bo-bar-group"><div class="bo-bar" style="height:10%"></div><div class="bo-bar alt" style="height:3%"></div></div><div class="bo-bar-group"><div class="bo-bar" style="height:4%"></div><div class="bo-bar alt" style="height:1%"></div></div><div class="bo-bar-group"><div class="bo-bar" style="height:7%"></div><div class="bo-bar alt" style="height:3%"></div></div><div class="bo-bar-group"><div class="bo-bar" style="height:81%"></div><div class="bo-bar alt" style="height:4%"></div></div><div class="bo-bar-group"><div class="bo-bar" style="height:100%"></div><div class="bo-bar alt" style="height:6%"></div></div><div class="bo-bar-group"><div class="bo-bar" style="height:82%"></div><div class="bo-bar alt" style="height:4%"></div></div><div class="bo-bar-group"><div class="bo-bar" style="height:60%"></div><div class="bo-bar alt" style="height:4%"></div></div><div class="bo-bar-group"><div class="bo-bar" style="height:12%"></div><div class="bo-bar alt" style="height:3%"></div></div><div class="bo-bar-group"><div class="bo-bar" style="height:3%"></div><div class="bo-bar alt" style="height:24%"></div></div>
-                      </div>
-                      <div class="bo-axis">
-                        <span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span>
-                      </div>
-                      <div class="bo-legend">
-                        <span
-                          ><i style="background: var(--chart-blue)"></i>2026 (Total:
-                          374)</span
-                        >
-                        <span
-                          ><i style="background: var(--chart-orange)"></i>2025
-                          (Total: 16)</span
-                        >
-                      </div>
-                    </div>
-                    <div class="bo-chart">
-                      <div class="bo-chart-head">
-                        <strong>Flight Trip</strong>
-                        <span>Bookings by trip type</span>
-                      </div>
-                      <div class="bo-donut">
-                        <div class="bo-donut-label">2<small>Total</small></div>
-                      </div>
-                      <div
-                        class="bo-donut-legend"
-                        style="display: flex; justify-content: space-around"
-                      >
-                        <span
-                          ><i style="background: var(--chart-blue)"></i>ONEWAY 1 &middot;
-                          50%</span
-                        >
-                        <span
-                          ><i style="background: var(--chart-orange)"></i
-                          >ROUNDTRIP 1 &middot; 50%</span
-                        >
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
+            <img
+              src="https://firebasestorage.googleapis.com/v0/b/dev-alvis.appspot.com/o/documentation%2Fmanual-book-bo-product-v2%2Fdashboard.png?alt=media&token=4dee53f5-e2c0-444b-91d0-7cbc8020eee8"
+              alt="Dashboard Backoffice Product — modul Flight"
+              style="width: 100%; height: auto; display: block; border: 1px solid var(--border); border-radius: 10px"
+            />
             <div class="img-caption">
               <strong>Gambar 1.1:</strong> Dashboard modul Flight di Backoffice
-              Product. Menu produk ada di sisi kiri, dan area konten di tengah
-              berisi filter, ringkasan transaksi, serta grafik penjualan.
+              Product. Menu produk ada di sisi kiri, area konten di tengah
+              berisi filter, ringkasan transaksi, dan grafik penjualan. Angka
+              merah pada menu menandai daftar transaksi yang sedang aktif.
             </div>
           </div>
 
@@ -4447,6 +4307,18 @@
                 </td>
               </tr>
               <tr>
+                <td>
+                  <code>waiting for confirmation</code>
+                </td>
+                <td>
+                  Pembayaran sudah masuk, tetapi belum terkonfirmasi berhasil
+                </td>
+                <td>
+                  Pantau lewat menu
+                  <a href="#bab3-1">Waiting for Confirmation</a>
+                </td>
+              </tr>
+              <tr>
                 <td><code>paid</code></td>
                 <td>Pembayaran berhasil, tiket sedang diproses</td>
                 <td>Pantau status tiket</td>
@@ -4569,58 +4441,106 @@
           </p>
 
           <h3 id="bab3-1">
-            <i class="fas fa-compass"></i> 3.1 Modul Flight &amp; Dua Sumber
-            Transaksi
+            <i class="fas fa-compass"></i> 3.1 Menu di Dalam Modul Flight
           </h3>
           <p>
-            Menu produk ada di sisi kiri: <strong>Flight</strong>,
+            Menu produk ada di sisi kiri halaman: <strong>Flight</strong>,
             <strong>Hotel</strong>, <strong>Train</strong>, dan
-            <strong>Payment</strong>. Di dalam modul Flight tersedia halaman
-            <em>Dashboard</em>, <em>Transaction</em>,
-            <em>Katrina Transaction</em>, <em>Waiting for Confirmation</em>, dan
-            <em>Monitoring</em>.
-          </p>
-          <p>
-            Transaksi flight datang dari <strong>dua sumber</strong>, dan
-            keduanya punya halaman sendiri:
+            <strong>Payment</strong>. Di dalam modul <strong>Flight</strong>
+            ada dua kelompok menu: <em>Flight Transaction</em> — daftar
+            transaksi menurut asal dan status pembayaran — dan
+            <em>Monitoring</em> — daftar transaksi menurut jadwal flight.
           </p>
 
           <table class="matrix">
             <thead>
               <tr>
-                <th style="width: 30%">Sumber transaksi</th>
-                <th style="width: 36%">Asal booking</th>
-                <th>Bedanya</th>
+                <th style="width: 26%">Menu</th>
+                <th style="width: 40%">Isi halaman</th>
+                <th>Kapan dipakai</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <td>
-                  <strong>Katrina Transaction</strong>
+                  <strong>Transaction</strong>
                 </td>
                 <td>
-                  Booking dibuat di sistem KATRINA, lalu masuk ke ALVIS /
-                  Panorama JTB untuk dibayar
+                  Daftar transaksi flight yang dibuat melalui platform
+                  <strong>PTC</strong> dan <strong>ALVIS</strong>
                 </td>
                 <td>
-                  Status booking sudah sukses sejak transaksi dibuat di KATRINA
+                  Menelusuri transaksi yang masuk lewat kanal booking langsung
                 </td>
               </tr>
               <tr>
                 <td>
-                  <strong>Transaction</strong>
+                  <strong>Katrina Transaction</strong>
                 </td>
                 <td>
-                  Booking dibuat langsung oleh tamu lewat ALVIS Mobile atau Web
-                  Panorama JTB
+                  Daftar transaksi flight yang berasal dari
+                  <strong>KATRINA</strong> — baik yang ditambahkan melalui
+                  ALVIS maupun PTC
+                </td>
+                <td>Menelusuri transaksi yang asalnya dari KATRINA</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Waiting for Confirmation</strong>
                 </td>
                 <td>
-                  Status booking baru sukses setelah data penumpang terisi dan
-                  KATRINA berhasil memproses booking
+                  Daftar transaksi berstatus <em>waiting for confirmation</em> —
+                  pembayaran sudah masuk, tetapi belum terkonfirmasi
                 </td>
+                <td>
+                  Memastikan setiap pembayaran benar-benar berhasil
+                  terkonfirmasi
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Upcoming Flight</strong>
+                </td>
+                <td>
+                  Daftar transaksi untuk flight yang akan berangkat
+                </td>
+                <td>
+                  Menyiapkan keberangkatan — memastikan tiket dan dokumen siap
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Ongoing Flight</strong>
+                </td>
+                <td>
+                  Daftar transaksi untuk flight yang sedang berlangsung
+                </td>
+                <td>Memantau perjalanan yang sedang berjalan</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Past Trip Flight</strong>
+                </td>
+                <td>
+                  Daftar transaksi untuk flight yang telah berlangsung
+                </td>
+                <td>Rekonsiliasi transaksi yang sudah selesai</td>
               </tr>
             </tbody>
           </table>
+
+          <div class="info-box info">
+            <i class="fas fa-info-circle"></i>
+            <div>
+              Selain asal booking, <strong>Transaction</strong> dan
+              <strong>Katrina Transaction</strong> juga berbeda pada arti status
+              booking. Pada transaksi dari KATRINA, status booking sudah sukses
+              sejak transaksi dibuat di KATRINA. Pada transaksi yang dibooking
+              langsung melalui ALVIS Mobile atau Web Panorama JTB, status
+              booking baru sukses setelah data penumpang terisi dan KATRINA
+              berhasil memproses booking.
+            </div>
+          </div>
 
           <div
             class="img-container"
@@ -4632,15 +4552,15 @@
             >
             <div class="bo-window" data-slot="bo-02-transaction-list">
               <div class="bo-topbar"><div class="bo-brand"><i class="fas fa-bars"></i> BO Web V2 <span>Panorama JTB</span></div><div class="bo-crumb"><span>Flight</span><i class="fas fa-chevron-right"></i><span>Transaction</span><i class="fas fa-chevron-right"></i><strong>Transaction</strong></div><div class="bo-user"><i class="fas fa-user-circle"></i> admin.backoffice <i class="fas fa-chevron-down"></i></div></div><div class="bo-body">
-                <div class="bo-rail"><div class="bo-rail-brand"><i class="fas fa-plane"></i><div><strong>BO Web V2</strong><small>Panorama JTB</small></div></div><h6>Flight</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item active"><i class="fas fa-list"></i> Transaction</div><div class="bo-rail-item"><i class="fas fa-list"></i> Katrina Transaction</div><div class="bo-rail-item"><i class="fas fa-hourglass"></i> Waiting for Confirmation</div><div class="bo-rail-item"><i class="fas fa-eye"></i> Monitoring</div><div class="bo-rail-sep"></div><h6>Hotel</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-list"></i> Hotel Transaction</div><div class="bo-rail-sep"></div><h6>Train</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-list"></i> Train Transaction</div><div class="bo-rail-sep"></div><h6>Payment</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-credit-card"></i> Flight Payment</div><div class="bo-rail-user"><span class="bo-avatar">AR</span><div><strong>Anisa Reviyana Sakti</strong><small>Admin Backoffice</small></div></div></div><div class="bo-main">
+                <div class="bo-rail"><div class="bo-rail-brand"><i class="fas fa-plane"></i><div><strong>BO Web V2</strong><small>Panorama JTB</small></div></div><h6>Flight</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-group"><i class="fas fa-list"></i> Flight Transaction<i class="fas fa-chevron-down"></i></div><div class="bo-rail-item sub active"><i class="fas fa-circle"></i> Transaction</div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Katrina Transaction</div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Waiting for Confirmation</div><div class="bo-rail-group"><i class="fas fa-eye"></i> Monitoring<i class="fas fa-chevron-down"></i></div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Upcoming Flight</div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Ongoing Flight</div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Past Trip Flight</div><div class="bo-rail-sep"></div><h6>Hotel</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-list"></i> Hotel Transaction</div><div class="bo-rail-sep"></div><h6>Train</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-list"></i> Train Transaction</div><div class="bo-rail-sep"></div><h6>Payment</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-credit-card"></i> Flight Payment</div><div class="bo-rail-user"><span class="bo-avatar">AR</span><div><strong>Anisa Reviyana Sakti</strong><small>Admin Backoffice</small></div></div></div><div class="bo-main">
                   <div class="bo-toolbar">
                     <div class="bo-search">
                       <i class="fas fa-search"></i> Cari kode booking, nama
                       tamu, nomor tiket…
                     </div>
                     <span class="bo-chip active">Semua</span>
-                    <span class="bo-chip">Booking KATRINA</span>
-                    <span class="bo-chip">Booking ALVIS</span>
+                    <span class="bo-chip">PTC</span>
+                    <span class="bo-chip">ALVIS</span>
                     <span class="bo-btn ghost"
                       ><i class="fas fa-sliders-h"></i> Filter</span
                     >
@@ -4649,25 +4569,25 @@
                     <thead>
                       <tr>
                         <th>Kode Booking</th>
-                        <th>Sumber</th>
                         <th>Tamu</th>
                         <th>Rute</th>
+                        <th>Nominal</th>
                         <th>Status</th>
                       </tr>
                     </thead>
                     <tbody>
                       <tr>
-                        <td><strong>KATR-88213</strong></td>
-                        <td><span class="bo-pill neutral">KATRINA</span></td>
-                        <td>Rina Kusuma</td>
-                        <td>CGK → SIN</td>
+                        <td><strong>FLT-2026-00146</strong></td>
+                        <td>Budi Santoso</td>
+                        <td>CGK → KUL</td>
+                        <td>Rp 3.100.000</td>
                         <td><span class="bo-pill success">Paid</span></td>
                       </tr>
                       <tr>
                         <td><strong>FLT-2026-00147</strong></td>
-                        <td><span class="bo-pill info">ALVIS / Panorama</span></td>
                         <td>Dewi Lestari</td>
                         <td>SUB → DPS</td>
+                        <td>Rp 2.875.000</td>
                         <td><span class="bo-pill warning">Pending</span></td>
                       </tr>
                     </tbody>
@@ -4680,9 +4600,11 @@
               </div>
             </div>
             <div class="img-caption">
-              <strong>Gambar 3.1:</strong> Daftar transaksi flight. Kolom
-              <strong>Sumber</strong> menunjukkan asal transaksi, dan filter di
-              atas dipakai untuk mempersempit pencarian.
+              <strong>Gambar 3.1:</strong> Halaman <strong>Transaction</strong>
+              — daftar transaksi flight dari platform PTC dan ALVIS. Menu
+              <strong>Katrina Transaction</strong> menampilkan daftar serupa
+              untuk transaksi yang berasal dari KATRINA. Filter di atas dipakai
+              untuk mempersempit pencarian.
             </div>
           </div>
 
@@ -4864,7 +4786,7 @@
               ganti dengan screenshot resmi</span
             >
             <div class="bo-window" data-slot="bo-05-detail-failed-issued">
-              <div class="bo-topbar"><div class="bo-brand"><i class="fas fa-bars"></i> BO Web V2 <span>Panorama JTB</span></div><div class="bo-crumb"><span>Flight</span><i class="fas fa-chevron-right"></i><span>Transaction</span><i class="fas fa-chevron-right"></i><strong>FLT-2026-00145</strong></div><div class="bo-user"><i class="fas fa-user-circle"></i> admin.backoffice <i class="fas fa-chevron-down"></i></div></div><div class="bo-body"><div class="bo-rail"><div class="bo-rail-brand"><i class="fas fa-plane"></i><div><strong>BO Web V2</strong><small>Panorama JTB</small></div></div><h6>Flight</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item active"><i class="fas fa-list"></i> Transaction</div><div class="bo-rail-item"><i class="fas fa-list"></i> Katrina Transaction</div><div class="bo-rail-item"><i class="fas fa-hourglass"></i> Waiting for Confirmation</div><div class="bo-rail-item"><i class="fas fa-eye"></i> Monitoring</div><div class="bo-rail-sep"></div><h6>Hotel</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-list"></i> Hotel Transaction</div><div class="bo-rail-sep"></div><h6>Train</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-list"></i> Train Transaction</div><div class="bo-rail-sep"></div><h6>Payment</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-credit-card"></i> Flight Payment</div><div class="bo-rail-user"><span class="bo-avatar">AR</span><div><strong>Anisa Reviyana Sakti</strong><small>Admin Backoffice</small></div></div></div><div class="bo-main">
+              <div class="bo-topbar"><div class="bo-brand"><i class="fas fa-bars"></i> BO Web V2 <span>Panorama JTB</span></div><div class="bo-crumb"><span>Flight</span><i class="fas fa-chevron-right"></i><span>Transaction</span><i class="fas fa-chevron-right"></i><strong>FLT-2026-00145</strong></div><div class="bo-user"><i class="fas fa-user-circle"></i> admin.backoffice <i class="fas fa-chevron-down"></i></div></div><div class="bo-body"><div class="bo-rail"><div class="bo-rail-brand"><i class="fas fa-plane"></i><div><strong>BO Web V2</strong><small>Panorama JTB</small></div></div><h6>Flight</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-group"><i class="fas fa-list"></i> Flight Transaction<i class="fas fa-chevron-down"></i></div><div class="bo-rail-item sub active"><i class="fas fa-circle"></i> Transaction</div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Katrina Transaction</div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Waiting for Confirmation</div><div class="bo-rail-group"><i class="fas fa-eye"></i> Monitoring<i class="fas fa-chevron-down"></i></div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Upcoming Flight</div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Ongoing Flight</div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Past Trip Flight</div><div class="bo-rail-sep"></div><h6>Hotel</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-list"></i> Hotel Transaction</div><div class="bo-rail-sep"></div><h6>Train</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-list"></i> Train Transaction</div><div class="bo-rail-sep"></div><h6>Payment</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-credit-card"></i> Flight Payment</div><div class="bo-rail-user"><span class="bo-avatar">AR</span><div><strong>Anisa Reviyana Sakti</strong><small>Admin Backoffice</small></div></div></div><div class="bo-main">
                 <div class="bo-panel-head">
                   <strong
                     ><i class="fas fa-chevron-left"></i> Transactions /
@@ -4995,7 +4917,7 @@
               ganti dengan screenshot resmi</span
             >
             <div class="bo-window" data-slot="bo-06-detail-dokumen-kosong">
-              <div class="bo-topbar"><div class="bo-brand"><i class="fas fa-bars"></i> BO Web V2 <span>Panorama JTB</span></div><div class="bo-crumb"><span>Flight</span><i class="fas fa-chevron-right"></i><span>Transaction</span><i class="fas fa-chevron-right"></i><strong>FLT-2026-00146</strong></div><div class="bo-user"><i class="fas fa-user-circle"></i> admin.backoffice <i class="fas fa-chevron-down"></i></div></div><div class="bo-body"><div class="bo-rail"><div class="bo-rail-brand"><i class="fas fa-plane"></i><div><strong>BO Web V2</strong><small>Panorama JTB</small></div></div><h6>Flight</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item active"><i class="fas fa-list"></i> Transaction</div><div class="bo-rail-item"><i class="fas fa-list"></i> Katrina Transaction</div><div class="bo-rail-item"><i class="fas fa-hourglass"></i> Waiting for Confirmation</div><div class="bo-rail-item"><i class="fas fa-eye"></i> Monitoring</div><div class="bo-rail-sep"></div><h6>Hotel</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-list"></i> Hotel Transaction</div><div class="bo-rail-sep"></div><h6>Train</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-list"></i> Train Transaction</div><div class="bo-rail-sep"></div><h6>Payment</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-credit-card"></i> Flight Payment</div><div class="bo-rail-user"><span class="bo-avatar">AR</span><div><strong>Anisa Reviyana Sakti</strong><small>Admin Backoffice</small></div></div></div><div class="bo-main">
+              <div class="bo-topbar"><div class="bo-brand"><i class="fas fa-bars"></i> BO Web V2 <span>Panorama JTB</span></div><div class="bo-crumb"><span>Flight</span><i class="fas fa-chevron-right"></i><span>Transaction</span><i class="fas fa-chevron-right"></i><strong>FLT-2026-00146</strong></div><div class="bo-user"><i class="fas fa-user-circle"></i> admin.backoffice <i class="fas fa-chevron-down"></i></div></div><div class="bo-body"><div class="bo-rail"><div class="bo-rail-brand"><i class="fas fa-plane"></i><div><strong>BO Web V2</strong><small>Panorama JTB</small></div></div><h6>Flight</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-group"><i class="fas fa-list"></i> Flight Transaction<i class="fas fa-chevron-down"></i></div><div class="bo-rail-item sub active"><i class="fas fa-circle"></i> Transaction</div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Katrina Transaction</div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Waiting for Confirmation</div><div class="bo-rail-group"><i class="fas fa-eye"></i> Monitoring<i class="fas fa-chevron-down"></i></div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Upcoming Flight</div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Ongoing Flight</div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Past Trip Flight</div><div class="bo-rail-sep"></div><h6>Hotel</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-list"></i> Hotel Transaction</div><div class="bo-rail-sep"></div><h6>Train</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-list"></i> Train Transaction</div><div class="bo-rail-sep"></div><h6>Payment</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-credit-card"></i> Flight Payment</div><div class="bo-rail-user"><span class="bo-avatar">AR</span><div><strong>Anisa Reviyana Sakti</strong><small>Admin Backoffice</small></div></div></div><div class="bo-main">
                 <div class="bo-tabs">
                   <span class="bo-tab">Detail Transaksi</span>
                   <span class="bo-tab">Pembayaran</span>
@@ -5179,7 +5101,7 @@
               ganti dengan screenshot resmi</span
             >
             <div class="bo-window" data-slot="bo-07-detail-dokumen-terbit">
-              <div class="bo-topbar"><div class="bo-brand"><i class="fas fa-bars"></i> BO Web V2 <span>Panorama JTB</span></div><div class="bo-crumb"><span>Flight</span><i class="fas fa-chevron-right"></i><span>Transaction</span><i class="fas fa-chevron-right"></i><strong>FLT-2026-00146</strong></div><div class="bo-user"><i class="fas fa-user-circle"></i> admin.backoffice <i class="fas fa-chevron-down"></i></div></div><div class="bo-body"><div class="bo-rail"><div class="bo-rail-brand"><i class="fas fa-plane"></i><div><strong>BO Web V2</strong><small>Panorama JTB</small></div></div><h6>Flight</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item active"><i class="fas fa-list"></i> Transaction</div><div class="bo-rail-item"><i class="fas fa-list"></i> Katrina Transaction</div><div class="bo-rail-item"><i class="fas fa-hourglass"></i> Waiting for Confirmation</div><div class="bo-rail-item"><i class="fas fa-eye"></i> Monitoring</div><div class="bo-rail-sep"></div><h6>Hotel</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-list"></i> Hotel Transaction</div><div class="bo-rail-sep"></div><h6>Train</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-list"></i> Train Transaction</div><div class="bo-rail-sep"></div><h6>Payment</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-credit-card"></i> Flight Payment</div><div class="bo-rail-user"><span class="bo-avatar">AR</span><div><strong>Anisa Reviyana Sakti</strong><small>Admin Backoffice</small></div></div></div><div class="bo-main">
+              <div class="bo-topbar"><div class="bo-brand"><i class="fas fa-bars"></i> BO Web V2 <span>Panorama JTB</span></div><div class="bo-crumb"><span>Flight</span><i class="fas fa-chevron-right"></i><span>Transaction</span><i class="fas fa-chevron-right"></i><strong>FLT-2026-00146</strong></div><div class="bo-user"><i class="fas fa-user-circle"></i> admin.backoffice <i class="fas fa-chevron-down"></i></div></div><div class="bo-body"><div class="bo-rail"><div class="bo-rail-brand"><i class="fas fa-plane"></i><div><strong>BO Web V2</strong><small>Panorama JTB</small></div></div><h6>Flight</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-group"><i class="fas fa-list"></i> Flight Transaction<i class="fas fa-chevron-down"></i></div><div class="bo-rail-item sub active"><i class="fas fa-circle"></i> Transaction</div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Katrina Transaction</div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Waiting for Confirmation</div><div class="bo-rail-group"><i class="fas fa-eye"></i> Monitoring<i class="fas fa-chevron-down"></i></div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Upcoming Flight</div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Ongoing Flight</div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Past Trip Flight</div><div class="bo-rail-sep"></div><h6>Hotel</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-list"></i> Hotel Transaction</div><div class="bo-rail-sep"></div><h6>Train</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-list"></i> Train Transaction</div><div class="bo-rail-sep"></div><h6>Payment</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-credit-card"></i> Flight Payment</div><div class="bo-rail-user"><span class="bo-avatar">AR</span><div><strong>Anisa Reviyana Sakti</strong><small>Admin Backoffice</small></div></div></div><div class="bo-main">
                 <div class="bo-tabs">
                   <span class="bo-tab">Detail Transaksi</span>
                   <span class="bo-tab">Pembayaran</span>
@@ -5347,14 +5269,14 @@
             >
             <div class="bo-window" data-slot="bo-08-list-kosong">
               <div class="bo-topbar"><div class="bo-brand"><i class="fas fa-bars"></i> BO Web V2 <span>Panorama JTB</span></div><div class="bo-crumb"><span>Flight</span><i class="fas fa-chevron-right"></i><span>Transaction</span><i class="fas fa-chevron-right"></i><strong>Transaction</strong></div><div class="bo-user"><i class="fas fa-user-circle"></i> admin.backoffice <i class="fas fa-chevron-down"></i></div></div><div class="bo-body">
-                <div class="bo-rail"><div class="bo-rail-brand"><i class="fas fa-plane"></i><div><strong>BO Web V2</strong><small>Panorama JTB</small></div></div><h6>Flight</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item active"><i class="fas fa-list"></i> Transaction</div><div class="bo-rail-item"><i class="fas fa-list"></i> Katrina Transaction</div><div class="bo-rail-item"><i class="fas fa-hourglass"></i> Waiting for Confirmation</div><div class="bo-rail-item"><i class="fas fa-eye"></i> Monitoring</div><div class="bo-rail-sep"></div><h6>Hotel</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-list"></i> Hotel Transaction</div><div class="bo-rail-sep"></div><h6>Train</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-list"></i> Train Transaction</div><div class="bo-rail-sep"></div><h6>Payment</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-credit-card"></i> Flight Payment</div><div class="bo-rail-user"><span class="bo-avatar">AR</span><div><strong>Anisa Reviyana Sakti</strong><small>Admin Backoffice</small></div></div></div><div class="bo-main">
+                <div class="bo-rail"><div class="bo-rail-brand"><i class="fas fa-plane"></i><div><strong>BO Web V2</strong><small>Panorama JTB</small></div></div><h6>Flight</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-group"><i class="fas fa-list"></i> Flight Transaction<i class="fas fa-chevron-down"></i></div><div class="bo-rail-item sub active"><i class="fas fa-circle"></i> Transaction</div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Katrina Transaction</div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Waiting for Confirmation</div><div class="bo-rail-group"><i class="fas fa-eye"></i> Monitoring<i class="fas fa-chevron-down"></i></div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Upcoming Flight</div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Ongoing Flight</div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Past Trip Flight</div><div class="bo-rail-sep"></div><h6>Hotel</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-list"></i> Hotel Transaction</div><div class="bo-rail-sep"></div><h6>Train</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-list"></i> Train Transaction</div><div class="bo-rail-sep"></div><h6>Payment</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-credit-card"></i> Flight Payment</div><div class="bo-rail-user"><span class="bo-avatar">AR</span><div><strong>Anisa Reviyana Sakti</strong><small>Admin Backoffice</small></div></div></div><div class="bo-main">
                   <div class="bo-toolbar">
                     <div class="bo-search">
                       <i class="fas fa-search"></i> KATR-88213
                     </div>
                     <span class="bo-chip active">Semua</span>
-                    <span class="bo-chip">Booking KATRINA</span>
-                    <span class="bo-chip">Booking ALVIS</span>
+                    <span class="bo-chip">PTC</span>
+                    <span class="bo-chip">ALVIS</span>
                   </div>
                   <div class="bo-alert info" style="margin: 24px 0">
                     <i class="fas fa-inbox"></i>
@@ -5921,7 +5843,8 @@
               <strong>Unggah screenshot resmi ke Firebase Storage</strong>
               <p>
                 Simpan pada folder
-                <code>documentation/backoffice-product/flight/</code>.
+                <code>documentation/manual-book-bo-product-v2/</code> — folder
+                yang sama dipakai screenshot dashboard.
               </p>
             </li>
             <li>
