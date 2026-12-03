@@ -3957,16 +3957,16 @@
             ><span class="chapter-num">4.5</span> CSR &amp; Invoice Kosong</a
           >
           <a href="#bab4-6"
-            ><span class="chapter-num">4.6</span> Status Issued Macet</a
+            ><span class="chapter-num">4.6</span> Pembayaran Belum Selesai</a
           >
           <a href="#bab4-7"
-            ><span class="chapter-num">4.7</span> Pembayaran Bermasalah</a
+            ><span class="chapter-num">4.7</span> Transaksi Tak Ditemukan</a
           >
           <a href="#bab4-8"
-            ><span class="chapter-num">4.8</span> Transaksi Tak ditemukan</a
+            ><span class="chapter-num">4.8</span> Batal &amp; Refund</a
           >
           <a href="#bab4-9"
-            ><span class="chapter-num">4.9</span> Batal &amp; Refund</a
+            ><span class="chapter-num">4.9</span> Reservasi Gagal</a
           >
         </div>
         <div class="nav-section">Operasional</div>
@@ -4025,7 +4025,7 @@
           <div class="cover-meta">
             <span><i class="fas fa-plane"></i> Produk Flight</span>
             <span><i class="fas fa-user-shield"></i> Admin Backoffice</span>
-            <span><i class="fas fa-life-ring"></i> 9 kasus kendala</span>
+            <span><i class="fas fa-life-ring"></i> 8 kasus kendala</span>
             <span><i class="fas fa-tag"></i> v1.1</span>
           </div>
         </section>
@@ -4322,7 +4322,7 @@
                 </td>
                 <td>
                   Pantau. Bila lewat batas waktu, dampingi tamu mengulang
-                  pembayaran — lihat <a href="#bab4-7">section 4.7</a>
+                  pembayaran — lihat <a href="#bab4-6">section 4.6</a>
                 </td>
               </tr>
               <tr>
@@ -4345,8 +4345,8 @@
                   penerbitan e-ticket ke maskapai
                 </td>
                 <td>
-                  Pantau sampai 4 jam. Bila lewat 4 jam, kemungkinan sudah
-                  terjadi Fail Issued — lihat <a href="#bab4-6">section 4.6</a>
+                  Pantau. Bila berubah menjadi <em>Fail Issued</em>, tangani
+                  melalui <a href="#bab4-2">section 4.2</a>
                 </td>
               </tr>
               <tr>
@@ -4367,7 +4367,7 @@
                 </td>
                 <td>
                   <strong>Perlu tindakan</strong> — lihat
-                  <a href="#bab4-7">section 4.7</a>
+                  <a href="#bab4-6">section 4.6</a>
                 </td>
               </tr>
               <tr>
@@ -4378,7 +4378,7 @@
                 </td>
                 <td>
                   <strong>Perlu tindakan</strong> — lihat
-                  <a href="#bab4-10">section 4.10</a>
+                  <a href="#bab4-9">section 4.9</a>
                 </td>
               </tr>
               <tr>
@@ -4428,7 +4428,7 @@
                 </td>
                 <td>
                   <strong>Perlu tindakan</strong> — lihat
-                  <a href="#bab4-7">section 4.7</a>
+                  <a href="#bab4-6">section 4.6</a>
                 </td>
               </tr>
               <tr>
@@ -4436,7 +4436,7 @@
                 <td>Transaksi pembayaran dibatalkan</td>
                 <td>
                   <strong>Perlu tindakan</strong> — lihat
-                  <a href="#bab4-9">section 4.9</a>
+                  <a href="#bab4-8">section 4.8</a>
                 </td>
               </tr>
               <tr>
@@ -4482,8 +4482,8 @@
               <div class="st"><span class="bo-pill danger">Fail Issued</span></div>
               <h5>Tiket gagal terbit</h5>
               <p>
-                Pembayaran sudah masuk, tetapi sistem gagal menerbitkan
-                e-ticket.
+                Tiket sedang diproses (<em>Issuing Process</em>) lalu gagal
+                terbit (<em>Fail Issued</em>) — satu kasus yang sama.
               </p>
               <a href="#bab4-2">Buka section 4.2 →</a>
             </div>
@@ -4494,7 +4494,7 @@
                 Sistem gagal membuat reservasi ke maskapai — kursi tidak
                 berhasil diamankan.
               </p>
-              <a href="#bab4-10">Buka section 4.10 →</a>
+              <a href="#bab4-9">Buka section 4.9 →</a>
             </div>
             <div class="triage-card">
               <div class="st"><span class="bo-pill danger">Issued</span></div>
@@ -4528,7 +4528,7 @@
                 termasuk nomor virtual account yang sudah habis masa
                 berlakunya.
               </p>
-              <a href="#bab4-7">Buka section 4.7 →</a>
+              <a href="#bab4-6">Buka section 4.6 →</a>
             </div>
             <div class="triage-card">
               <div class="st"><span class="bo-pill neutral">—</span></div>
@@ -4536,7 +4536,7 @@
               <p>
                 Booking yang seharusnya ada tidak muncul di daftar transaksi.
               </p>
-              <a href="#bab4-8">Buka section 4.8 →</a>
+              <a href="#bab4-7">Buka section 4.7 →</a>
             </div>
           </div>
         </section>
@@ -4755,7 +4755,7 @@
               dipakai bersama untuk menyaring transaksi yang perlu ditangani.
               Status <em>Expired</em> pada <strong>Payment Status</strong>
               berkaitan dengan pembayaran yang kedaluwarsa — lihat
-              <a href="#bab4-7">section 4.7</a>.
+              <a href="#bab4-6">section 4.6</a>.
             </li>
           </ul>
 
@@ -5018,15 +5018,6 @@
                 <td>Laporkan ke tim sistem</td>
               </tr>
               <tr>
-                <td>Status tiket tidak berubah</td>
-                <td>
-                  <span class="ui-label">Sync</span> setelah dikonfirmasi ke
-                  KATRINA
-                </td>
-                <td>Status berubah menjadi <code>Issued</code></td>
-                <td>Laporkan ke tim KATRINA</td>
-              </tr>
-              <tr>
                 <td>Pembayaran belum selesai / kedaluwarsa</td>
                 <td>Tidak ada — di sisi tamu</td>
                 <td>Tamu mengulang pembayaran</td>
@@ -5064,13 +5055,29 @@
             <i class="fas fa-check-circle"></i> 4.2 Tiket Gagal Terbit (Fail Issued)
           </h3>
           <div class="howto-head">
-            <span class="bo-pill danger">Status: Fail Issued</span>
-            <span class="bo-pill warning">Target respons: ≤ 30 menit</span>
+            <span class="bo-pill danger">Status: Issuing Process / Fail Issued</span>
+            <span class="bo-pill warning">Batas maksimal penanganan: 4 jam</span>
           </div>
           <p>
-            <strong>Kapan muncul:</strong> reservasi atau pembayaran sempat
-            tercatat, tetapi sistem gagal menerbitkan e-ticket.
+            <strong>Kapan muncul:</strong> tiket sedang diproses penerbitannya
+            (<em>Issuing Process</em>), atau sudah gagal terbit
+            (<em>Fail Issued</em>). Keduanya adalah satu kasus yang sama:
+            <em>Issuing Process</em> dipakai untuk menginformasikan ke tamu
+            bahwa tiket sedang diproses, dan justru pada proses itulah
+            kemungkinan <em>Fail Issued</em> terjadi.
           </p>
+
+          <div class="info-box warning">
+            <i class="fas fa-clock"></i>
+            <div>
+              <strong>4 jam adalah batas maksimal penanganan kasus
+              penerbitan tiket</strong>, bukan acuan waktu normal. Begitu
+              gagal issued terjadi, tim menjanjikan kepada tamu bahwa
+              masalahnya diselesaikan sebelum 4 jam. Karena itu kasus yang
+              masuk lewat email <em>Fail Issued</em> perlu segera ditangani,
+              tanpa menunggu jadwal monitoring harian.
+            </div>
+          </div>
 
           <div
             class="img-container"
@@ -5144,6 +5151,14 @@
           >
           <ol class="step-list">
             <li>
+              <strong>Cek email <em>Fail Issued</em> yang masuk</strong>
+              <p>
+                Setiap kali terjadi gagal issued, sistem otomatis mengirim
+                email <em>Fail Issued</em> ke tim terkait. Email ini yang
+                menjadi pemicu penanganan.
+              </p>
+            </li>
+            <li>
               <strong>Konfirmasi ke tim KATRINA</strong>
               <p>
                 Pastikan tiket memang sudah berhasil diterbitkan di KATRINA.
@@ -5164,7 +5179,9 @@
               <p>
                 Status berubah menjadi <code>Issued</code>? Lanjut ke
                 <a href="#bab4-5">section 4.5</a> untuk memastikan dokumen
-                terbit. Masih gagal? Lanjut ke langkah 4.
+                terbit. Masih <em>Fail Issued</em>? Lanjut ke langkah 5. Masih
+                <em>Issuing Process</em>? Hubungi tim KATRINA agar kabar
+                status dikirim ulang.
               </p>
             </li>
             <li>
@@ -5451,84 +5468,7 @@
 
           <hr />
 
-          <!-- ============ 4.6 ============ -->
           <h3 id="bab4-6">
-            <i class="fas fa-hourglass-half"></i> 4.6 Issuing Process yang Terlalu Lama
-          </h3>
-          <div class="howto-head">
-            <span class="bo-pill warning">Status: Issuing Process</span>
-            <span class="bo-pill warning">Batas waktu: 4 jam</span>
-          </div>
-          <p>
-            <strong>Kapan muncul:</strong> pembayaran sudah masuk, tetapi
-            status tiket tidak pernah berubah dari <em>Issuing Process</em>.
-          </p>
-
-          <div class="info-box info">
-            <i class="fas fa-clock"></i>
-            <div>
-              Sistem menginformasikan ke tamu bahwa proses penerbitan tiket
-              berlangsung <strong>sampai dengan 4 jam</strong>. Selama masih di
-              bawah 4 jam, transaksi ini masih berjalan normal dan cukup
-              dipantau. Namun bila prosesnya <strong>melebihi 4 jam</strong>,
-              besar kemungkinan sudah terjadi <em>Fail Issued</em>.
-            </div>
-          </div>
-
-          <div class="block-label"
-            ><i class="fas fa-list"></i> Cara menangani</div
-          >
-          <ol class="step-list">
-            <li>
-              <strong>Cek email <em>Fail Issued</em> yang masuk</strong>
-              <p>
-                Setiap kali terjadi gagal issued, sistem otomatis mengirim
-                email <em>Fail Issued</em> ke tim terkait. Kalau email itu
-                sudah masuk, berarti kasusnya memang <em>Fail Issued</em> —
-                penanganannya memakai
-                <a href="#bab4-2">section 4.2</a>.
-              </p>
-            </li>
-            <li>
-              <strong>Belum ada email? Hubungi tim KATRINA</strong>
-              <p>
-                Minta konfirmasi status tiket di KATRINA, dan agar KATRINA
-                mengirim ulang kabar status ke ALVIS.
-              </p>
-            </li>
-            <li>
-              <strong>Klik <span class="ui-label">Sync</span></strong>
-              <p>
-                Setelah KATRINA mengonfirmasi tiket terbit, tarik status
-                terbaru ke backoffice.
-              </p>
-            </li>
-            <li>
-              <strong>Masih Issuing Process setelah 4 jam?</strong>
-              <p>
-                Laporkan ke tim sistem — kemungkinan besar kabar status dari
-                KATRINA tidak terkirim ke ALVIS. Sertakan kode transaksi, waktu
-                mulai proses, dan hasil Sync.
-              </p>
-            </li>
-          </ol>
-
-          <div class="callout callout-success-custom">
-            <div class="callout-title">💡 Catatan</div>
-            <p>
-              Email <em>Fail Issued</em> dikirim otomatis oleh sistem setiap
-              kali kasus terjadi, supaya tim terkait dapat segera melakukan
-              support atas transaksi tersebut. Email inilah yang biasanya
-              menjadi pemicu penanganan — karena itu email tersebut sebaiknya
-              ditindaklanjuti saat itu juga, tanpa menunggu jadwal monitoring
-              harian.
-            </p>
-          </div>
-
-          <hr />
-
-          <!-- ============ 4.7 ============ -->
-          <h3 id="bab4-7">
             <i class="fas fa-credit-card"></i> 4.7 Pembayaran Belum Selesai atau Kedaluwarsa
           </h3>
           <div class="howto-head">
@@ -5585,7 +5525,7 @@
           <hr />
 
           <!-- ============ 4.8 ============ -->
-          <h3 id="bab4-8">
+          <h3 id="bab4-7">
             <i class="fas fa-eye-slash"></i> 4.8 Transaksi Tidak Ditemukan
           </h3>
           <div class="howto-head">
@@ -5668,7 +5608,7 @@
           <hr />
 
           <!-- ============ 4.9 ============ -->
-          <h3 id="bab4-9">
+          <h3 id="bab4-8">
             <i class="fas fa-undo"></i> 4.9 Pembatalan dan Refund
           </h3>
           <div class="howto-head">
@@ -5721,7 +5661,7 @@
           <hr />
 
           <!-- ============ 4.10 FAIL BOOK ============ -->
-          <h3 id="bab4-10">
+          <h3 id="bab4-9">
             <i class="fas fa-chair"></i> 4.10 Reservasi Gagal (Fail Book)
           </h3>
           <div class="howto-head">
@@ -5816,7 +5756,8 @@
                 <td>
                   Transaksi sudah berstatus <code>Fail Issued</code> — tiket
                   gagal terbit. Email dikirim otomatis ke tim terkait agar
-                  dapat segera melakukan support
+                  dapat segera melakukan support. Janji ke tamu: diselesaikan
+                  sebelum 4 jam
                 </td>
                 <td>
                   Ikuti <a href="#bab4-2">section 4.2</a>: Sync dulu, lalu
@@ -5872,7 +5813,7 @@
             <tbody>
               <tr>
                 <td>Tiket gagal terbit</td>
-                <td><strong>≤ 30 menit</strong></td>
+                <td><strong>Maksimal 4 jam</strong></td>
                 <td>Tim support</td>
               </tr>
               <tr>
@@ -5886,9 +5827,6 @@
                 <td>Tim support</td>
               </tr>
               <tr>
-                <td>Issuing Process melebihi 4 jam</td>
-                <td>4 jam</td>
-                <td>Tim support</td>
               </tr>
               <tr>
                 <td>
@@ -6210,6 +6148,14 @@
                   Posisi transaksi dalam siklus pembayaran — Waiting for
                   Confirmation, Paid, Expired, Canceled, Processing Refund,
                   Refund.
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Issuing Process</strong></td>
+                <td>
+                  Pembayaran sudah masuk dan sistem sedang memproses
+                  penerbitan e-ticket ke maskapai. Status ini dipakai untuk
+                  menginformasikan ke tamu bahwa tiket sedang diproses.
                 </td>
               </tr>
               <tr>
