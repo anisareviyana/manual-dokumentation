@@ -4345,8 +4345,8 @@
                   penerbitan e-ticket ke maskapai
                 </td>
                 <td>
-                  Pantau. Bila terlalu lama, hubungi KATRINA — lihat
-                  <a href="#bab4-6">section 4.6</a>
+                  Pantau sampai 4 jam. Bila lewat 4 jam, kemungkinan sudah
+                  terjadi Fail Issued — lihat <a href="#bab4-6">section 4.6</a>
                 </td>
               </tr>
               <tr>
@@ -5457,42 +5457,73 @@
           </h3>
           <div class="howto-head">
             <span class="bo-pill warning">Status: Issuing Process</span>
-            <span class="bo-pill warning">Target respons: ≤ 60 menit</span>
+            <span class="bo-pill warning">Batas waktu: 4 jam</span>
           </div>
           <p>
             <strong>Kapan muncul:</strong> pembayaran sudah masuk, tetapi
             status tiket tidak pernah berubah dari <em>Issuing Process</em>.
-            Bisa karena proses di maskapai memang lama, atau kabar status dari
-            KATRINA tidak terkirim.
           </p>
+
+          <div class="info-box info">
+            <i class="fas fa-clock"></i>
+            <div>
+              Sistem menginformasikan ke tamu bahwa proses penerbitan tiket
+              berlangsung <strong>sampai dengan 4 jam</strong>. Selama masih di
+              bawah 4 jam, transaksi ini masih berjalan normal dan cukup
+              dipantau. Namun bila prosesnya <strong>melebihi 4 jam</strong>,
+              besar kemungkinan sudah terjadi <em>Fail Issued</em>.
+            </div>
+          </div>
 
           <div class="block-label"
             ><i class="fas fa-list"></i> Cara menangani</div
           >
           <ol class="step-list">
             <li>
-              <strong>Cek sudah berapa lama</strong>
+              <strong>Cek email <em>Fail Issued</em> yang masuk</strong>
               <p>
-                Waktu proses tiket bergantung kebijakan maskapai dan
-                ketersediaan tiket. Selama masih wajar, cukup pantau.
+                Setiap kali terjadi gagal issued, sistem otomatis mengirim
+                email <em>Fail Issued</em> ke tim terkait. Kalau email itu
+                sudah masuk, berarti kasusnya memang <em>Fail Issued</em> —
+                penanganannya memakai
+                <a href="#bab4-2">section 4.2</a>.
               </p>
             </li>
             <li>
-              <strong>Hubungi tim KATRINA</strong>
+              <strong>Belum ada email? Hubungi tim KATRINA</strong>
               <p>
-                Minta konfirmasi status tiket, dan agar KATRINA mengirim
-                ulang kabar status ke ALVIS.
+                Minta konfirmasi status tiket di KATRINA, dan agar KATRINA
+                mengirim ulang kabar status ke ALVIS.
               </p>
             </li>
             <li>
               <strong>Klik <span class="ui-label">Sync</span></strong>
               <p>
                 Setelah KATRINA mengonfirmasi tiket terbit, tarik status
-                terbaru. Kalau status tetap tidak berubah, laporkan ke tim
-                sistem.
+                terbaru ke backoffice.
+              </p>
+            </li>
+            <li>
+              <strong>Masih Issuing Process setelah 4 jam?</strong>
+              <p>
+                Laporkan ke tim sistem — kemungkinan besar kabar status dari
+                KATRINA tidak terkirim ke ALVIS. Sertakan kode transaksi, waktu
+                mulai proses, dan hasil Sync.
               </p>
             </li>
           </ol>
+
+          <div class="callout callout-success-custom">
+            <div class="callout-title">💡 Catatan</div>
+            <p>
+              Email <em>Fail Issued</em> dikirim otomatis oleh sistem setiap
+              kali kasus terjadi, supaya tim terkait dapat segera melakukan
+              support atas transaksi tersebut. Email inilah yang biasanya
+              menjadi pemicu penanganan — karena itu email tersebut sebaiknya
+              ditindaklanjuti saat itu juga, tanpa menunggu jadwal monitoring
+              harian.
+            </p>
+          </div>
 
           <hr />
 
@@ -5784,7 +5815,8 @@
                 </td>
                 <td>
                   Transaksi sudah berstatus <code>Fail Issued</code> — tiket
-                  gagal terbit
+                  gagal terbit. Email dikirim otomatis ke tim terkait agar
+                  dapat segera melakukan support
                 </td>
                 <td>
                   Ikuti <a href="#bab4-2">section 4.2</a>: Sync dulu, lalu
@@ -5854,8 +5886,8 @@
                 <td>Tim support</td>
               </tr>
               <tr>
-                <td>Status tiket macet</td>
-                <td>≤ 60 menit</td>
+                <td>Issuing Process melebihi 4 jam</td>
+                <td>4 jam</td>
                 <td>Tim support</td>
               </tr>
               <tr>
