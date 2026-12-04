@@ -5083,72 +5083,71 @@
             class="img-container"
             style="max-width: 980px; margin: 1.5rem auto"
           >
-            <span class="mockup-note"
-              ><i class="fas fa-screwdriver-wrench"></i> Mockup tampilan baru —
-              ganti dengan screenshot resmi</span
-            >
-            <div class="bo-window" data-slot="bo-05-detail-failed-issued">
-              <div class="bo-topbar"><div class="bo-brand"><i class="fas fa-bars"></i> BO Web V2 <span>Panorama JTB</span></div><div class="bo-crumb"><span>Flight</span><i class="fas fa-chevron-right"></i><span>Transaction</span><i class="fas fa-chevron-right"></i><strong>FLT-2026-00145</strong></div><div class="bo-user"><i class="fas fa-user-circle"></i> admin.backoffice <i class="fas fa-chevron-down"></i></div></div><div class="bo-body"><div class="bo-rail"><div class="bo-rail-brand"><i class="fas fa-plane"></i><div><strong>BO Web V2</strong><small>Panorama JTB</small></div></div><h6>Flight</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-group"><i class="fas fa-list"></i> Flight Transaction<i class="fas fa-chevron-down"></i></div><div class="bo-rail-item sub active"><i class="fas fa-circle"></i> Transaction</div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Katrina Transaction</div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Waiting for Confirmation</div><div class="bo-rail-group"><i class="fas fa-eye"></i> Monitoring<i class="fas fa-chevron-down"></i></div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Upcoming Flight</div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Ongoing Flight</div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Past Trip Flight</div><div class="bo-rail-sep"></div><h6>Hotel</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-list"></i> Hotel Transaction</div><div class="bo-rail-sep"></div><h6>Train</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-list"></i> Train Transaction</div><div class="bo-rail-sep"></div><h6>Payment</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-credit-card"></i> Flight Payment</div><div class="bo-rail-user"><span class="bo-avatar">AR</span><div><strong>Anisa Reviyana Sakti</strong><small>Admin Backoffice</small></div></div></div><div class="bo-main">
-                <div class="bo-panel-head">
-                  <strong
-                    ><i class="fas fa-chevron-left"></i> Transactions /
-                    FLT-2026-00145</strong
-                  >
-                  <div class="bo-actions">
-                    <span class="bo-btn primary"
-                      ><i class="fas fa-sync"></i> Sync</span
-                    >
-                    <span class="bo-btn danger"
-                      ><i class="fas fa-undo"></i> Update Payment Status</span
-                    >
-                  </div>
-                </div>
-                <div class="bo-badge-row" style="margin-bottom: 12px">
-                  <span class="bo-pill success">Paid</span>
-                  <span class="bo-pill danger">Fail Issued</span>
-                  <span class="bo-pill neutral">1 Pax</span>
-                  <span class="bo-pill neutral">CGK → SIN</span>
-                </div>
-                <div class="bo-alert danger">
-                  <i class="fas fa-exclamation-circle"></i>
-                  <span>
-                    <strong>Proses issued gagal.</strong> Coba
-                    <strong>Sync</strong> untuk menarik status terbaru dari
-                    KATRINA. Bila tetap gagal, gunakan
-                    <strong>Update Payment Status</strong> sebagai opsi
-                    terakhir.
-                  </span>
-                </div>
-                <div class="bo-panel">
-                  <div class="bo-panel-head">
-                    <strong>Riwayat status</strong>
-                  </div>
-                  <div class="bo-kv">
-                    <span class="k">15:02 — Pembayaran</span>
-                    <span class="v">Paid</span>
-                  </div>
-                  <div class="bo-kv">
-                    <span class="k">15:04 — Issued ke KATRINA</span>
-                    <span class="v">Diproses</span>
-                  </div>
-                  <div class="bo-kv">
-                    <span class="k">15:19 — Response KATRINA</span>
-                    <span class="v">Gagal</span>
-                  </div>
-                </div>
-              </div>
-            </div></div>
+            <img
+              src="https://firebasestorage.googleapis.com/v0/b/dev-alvis.appspot.com/o/documentation%2Fmanual-book-bo-product-v2%2Ffailed%20%20issued.png?alt=media&token=cd039c9e-396f-437b-b29c-623a14f2c9bd"
+              alt="Detail transaksi dengan status gagal terbit"
+              style="width: 100%; height: auto; display: block; border: 1px solid var(--border); border-radius: 10px"
+            />
             <div class="img-caption">
-              <strong>Gambar 4.1:</strong> Halaman detail transaksi dengan
-              status <strong>Fail Issued</strong>. Tersedia dua tombol:
-              <strong>Sync</strong> (langkah pertama) dan
-              <strong>Update Payment Status</strong> (pilihan terakhir).
+              <strong>Gambar 4.1a:</strong> Halaman detail transaksi yang
+              gagal menerbitkan tiket. Banner
+              <strong>PANDUAN MITIGASI: ISSUING FAILED</strong> memuat dua
+              pilihan: <strong>Opsi 1: Manual Issue &amp; Sync</strong> dan
+              <strong>Opsi 2: Refund Transaksi</strong>. Kolom
+              <strong>Status E-Ticket</strong> menunjukkan
+              <code>FAILED_TO_ISSUE</code>, dan tombol
+              <strong>Sync</strong> berada di bawah kartu
+              <strong>Informasi Pesanan</strong>.
+            </div>
+          </div>
+
+          <div
+            class="img-container"
+            style="max-width: 560px; margin: 1.5rem auto"
+          >
+            <img
+              src="https://firebasestorage.googleapis.com/v0/b/dev-alvis.appspot.com/o/documentation%2Fmanual-book-bo-product-v2%2Ffailed%20%20issued%20-%20pop%20up.png?alt=media&token=21f7c874-6366-4445-86f4-0dd76bff08bb"
+              alt="Pop up konfirmasi Sync"
+              style="width: 100%; height: auto; display: block; border: 1px solid var(--border); border-radius: 10px"
+            />
+            <div class="img-caption">
+              <strong>Gambar 4.1b:</strong> Pop up
+              <strong>Confirm Sync</strong>. Isinya seluruh perjalanan dalam
+              transaksi — maskapai, rute, jadwal, booking code, dan status
+              tiap perjalanan. Tekan <strong>Confirm</strong> untuk
+              menyelaraskan status, atau <strong>Cancel</strong> untuk
+              membatalkan.
+            </div>
+          </div>
+
+          <div
+            class="img-container"
+            style="max-width: 980px; margin: 1.5rem auto"
+          >
+            <img
+              src="https://firebasestorage.googleapis.com/v0/b/dev-alvis.appspot.com/o/documentation%2Fmanual-book-bo-product-v2%2Ffailed%20%20issued%20sukses.png?alt=media&token=d4d709c5-725a-43d0-9325-3adf5eb0b472"
+              alt="Transaksi setelah Sync berhasil — status sudah Issued"
+              style="width: 100%; height: auto; display: block; border: 1px solid var(--border); border-radius: 10px"
+            />
+            <div class="img-caption">
+              <strong>Gambar 4.1c:</strong> Setelah Sync berhasil, status
+              <strong>Status E-Ticket</strong> berubah dari
+              <code>FAILED_TO_ISSUE</code> menjadi <code>ISSUED</code> dan
+              banner mitigasi hilang. Peringatan yang muncul berikutnya adalah
+              <strong>INVOICE NOT GENERATED</strong> — persoalan dokumen
+              terpisah, ditangani di <a href="#bab4-4">section 4.4</a>.
             </div>
           </div>
 
           <div class="block-label"
             ><i class="fas fa-list"></i> Cara menangani</div
           >
+          <p>
+            Halaman ini memuat banner <strong>PANDUAN MITIGASI: ISSUING
+            FAILED</strong> yang memandu dua pilihan — <em>Opsi 1: Manual
+            Issue &amp; Sync</em> dan <em>Opsi 2: Refund Transaksi</em>.
+            Jalankan Opsi 1 lebih dulu.
+          </p>
           <ol class="step-list">
             <li>
               <strong>Cek email <em>Fail Issued</em> yang masuk</strong>
@@ -5169,19 +5168,25 @@
             <li>
               <strong>Klik <span class="ui-label">Sync</span></strong>
               <p>
-                Tombol muncul di bagian atas halaman detail transaksi,
-                bersamaan dengan peringatan <em>Failed Issued</em>. Tunggu
-                sampai status terbaru muncul.
+                Tombolnya ada di bawah kartu
+                <strong>Informasi Pesanan</strong>. Setelah diklik, muncul
+                pop up <strong>Confirm Sync</strong> yang menampilkan seluruh
+                perjalanan dalam transaksi — maskapai, rute, jadwal, booking
+                code, dan status tiap perjalanan. Pastikan semuanya berstatus
+                <code>FAILED_TO_ISSUE</code>, lalu tekan
+                <strong>Confirm</strong>.
               </p>
             </li>
             <li>
               <strong>Periksa hasilnya</strong>
               <p>
-                Status berubah menjadi <code>Issued</code>? Lanjut ke
-                <a href="#bab4-5">section 4.5</a> untuk memastikan dokumen
-                terbit. Masih <em>Fail Issued</em>? Lanjut ke langkah 5. Masih
-                <em>Issuing Process</em>? Hubungi tim KATRINA agar kabar
-                status dikirim ulang.
+                Status <strong>Status E-Ticket</strong> berubah dari
+                <code>FAILED_TO_ISSUE</code> menjadi <code>ISSUED</code> dan
+                banner mitigasi hilang? Kalau muncul peringatan lain —
+                misalnya <em>Invoice Not Generated</em> — itu persoalan dokumen
+                terpisah, ditangani di <a href="#bab4-4">section 4.4</a> dan
+                <a href="#bab4-5">section 4.5</a>. Kalau status masih
+                <code>FAILED_TO_ISSUE</code>, lanjut ke Opsi 2.
               </p>
             </li>
             <li>
@@ -5347,7 +5352,8 @@
               <p>
                 Tombol ada di kartu <strong>Informasi Pesanan</strong> —
                 versi kecil di sebelah angka <strong>Nomor Invoice</strong>,
-                dan versi besar di bawah kartu itu. Pilih salah satu.
+                dan versi besar di bawah kartu itu (lihat
+                <a href="#bab4-2">Gambar 4.1c</a>). Pilih salah satu.
               </p>
             </li>
             <li>
@@ -6238,7 +6244,7 @@
             <li>
               <strong>Ganti blok mockup dengan elemen gambar</strong>
               <p>
-                Contoh: blok <code>data-slot="bo-05-detail-failed-issued"</code>
+                Contoh: blok <code>data-slot="bo-06-detail-dokumen-kosong"</code>
                 diganti dengan
                 <code>&lt;div class="img-container"&gt;&lt;img src="…"
                   alt="…"&gt;&lt;/div&gt;</code>.
