@@ -4374,7 +4374,8 @@
                 <td><code>Fail Book</code></td>
                 <td>
                   Sistem gagal mengamankan kursi atau membuat reservasi ke pihak
-                  penyedia/maskapai
+                  penyedia/maskapai. Transaksi dikembalikan ke halaman awal
+                  (search flight) — belum ada proses pembayaran
                 </td>
                 <td>
                   <strong>Perlu tindakan</strong> — lihat
@@ -4491,8 +4492,9 @@
               <div class="st"><span class="bo-pill danger">Fail Book</span></div>
               <h5>Reservasi gagal dibuat</h5>
               <p>
-                Sistem gagal membuat reservasi ke maskapai — kursi tidak
-                berhasil diamankan.
+                Sistem gagal membuat reservasi ke maskapai. Booking gagal
+                terjadi sebelum pembayaran, jadi tidak ada proses pembayaran
+                di transaksi ini.
               </p>
               <a href="#bab4-9">Buka section 4.9 →</a>
             </div>
@@ -5030,6 +5032,17 @@
                 <td>Laporkan ke tim KATRINA</td>
               </tr>
               <tr>
+                <td>Reservasi gagal (Fail Book)</td>
+                <td>
+                  Tidak ada — transaksi kembali ke halaman search flight
+                </td>
+                <td>Tamu atau agen booking ulang</td>
+                <td>
+                  Tidak ada proses pembayaran, jadi tidak ada pengembalian
+                  dana
+                </td>
+              </tr>
+              <tr>
                 <td>Pembatalan / refund</td>
                 <td><span class="ui-label">Update Payment Status</span></td>
                 <td>Status jadi <code>Processing Refund</code></td>
@@ -5490,20 +5503,14 @@
             </li>
           </ol>
 
-          <div
-            class="img-container"
-            style="max-width: 980px; margin: 1.5rem auto"
-          >
-            <span class="mockup-note"
-              ><i class="fas fa-screwdriver-wrench"></i> Mockup tampilan baru —
-              ganti dengan screenshot resmi</span
-            >
-            <div class="bo-window" data-slot="bo-07-detail-dokumen-terbit"><div class="bo-topbar"><div class="bo-brand"><i class="fas fa-bars"></i> BO Web V2 <span>Panorama JTB</span></div><div class="bo-crumb"><span>Flight</span><i class="fas fa-chevron-right"></i><span>Transaction</span><i class="fas fa-chevron-right"></i><strong>FLT-2026-00146</strong></div><div class="bo-user"><i class="fas fa-user-circle"></i> admin.backoffice <i class="fas fa-chevron-down"></i></div></div><div class="bo-body"><div class="bo-rail"><div class="bo-rail-brand"><i class="fas fa-plane"></i><div><strong>BO Web V2</strong><small>Panorama JTB</small></div></div><h6>Flight</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-group"><i class="fas fa-list"></i> Flight Transaction<i class="fas fa-chevron-down"></i></div><div class="bo-rail-item sub active"><i class="fas fa-circle"></i> Transaction</div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Katrina Transaction</div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Waiting for Confirmation</div><div class="bo-rail-group"><i class="fas fa-eye"></i> Monitoring<i class="fas fa-chevron-down"></i></div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Upcoming Flight</div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Ongoing Flight</div><div class="bo-rail-item sub"><i class="fas fa-circle"></i> Past Trip Flight</div><div class="bo-rail-sep"></div><h6>Hotel</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-list"></i> Hotel Transaction</div><div class="bo-rail-sep"></div><h6>Train</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-list"></i> Train Transaction</div><div class="bo-rail-sep"></div><h6>Payment</h6><div class="bo-rail-item"><i class="fas fa-th-large"></i> Dashboard</div><div class="bo-rail-item"><i class="fas fa-credit-card"></i> Flight Payment</div><div class="bo-rail-user"><span class="bo-avatar">AR</span><div><strong>Anisa Reviyana Sakti</strong><small>Admin Backoffice</small></div></div></div><div class="bo-main"><div style="display: flex; gap: 12px; align-items: flex-start; flex-wrap: wrap"><div class="bo-panel" style="flex: 1"><div class="bo-panel-head"><strong>Informasi Pesanan</strong><span class="bo-pill success">Issued</span></div><div class="bo-kv"><span class="k">Katrina Order No</span><span class="v">FL-D1C54C323F</span></div><div class="bo-kv"><span class="k">Timelimit Booking</span><span class="v">04 Des 2026 15:21:12</span></div><div class="bo-kv"><span class="k">Booking Dari</span><span class="v">PTC</span></div><div class="bo-kv"><span class="k">Status E-Ticket</span><span class="v"><span class="bo-pill success">Issued</span></span></div><div class="bo-kv"><span class="k">Nomor Invoice</span><span class="v"><span class="bo-pill success">INV-2026-0720-145</span></span></div><div class="bo-kv"><span class="k">CSR No</span><span class="v">CSRO1-596-2600299<span class="bo-btn ghost" style="margin-left: 10px"><i class="fas fa-hashtag"></i> Generate CSR Number</span></span></div><div class="bo-actions" style="margin-top: 14px"><span class="bo-btn ghost"><i class="fas fa-paper-plane"></i> Kirim E-ticket</span><span class="bo-btn ghost"><i class="fas fa-pen"></i> Edit Payload</span><span class="bo-btn primary"><i class="fas fa-file-invoice"></i> Generate Invoice</span></div></div><div class="bo-panel" style="flex: 1"><div class="bo-panel-head"><strong>Detail Pembayaran &amp; Kontak</strong></div><div class="bo-kv"><span class="k">Referensi Pembayaran</span><span class="v">FLI3FOT9RM031226143323792</span></div><div class="bo-kv"><span class="k">Timelimit Pembayaran</span><span class="v">03 Des 2026 15:33:23</span></div><div class="bo-kv"><span class="k">Status Pembayaran</span><span class="v"><span class="bo-pill success">Paid</span></span></div><div class="bo-kv"><span class="k">Total Biaya</span><span class="v">IDR 1.388.530</span></div><div class="bo-kv"><span class="k">Customer</span><span class="v">MS PUTRI MASELI SIMILIKITI</span></div><div class="bo-kv"><span class="k">Branch</span><span class="v">PJTI</span></div><div class="bo-actions" style="margin-top: 14px"><span class="bo-btn danger"><i class="fas fa-pen"></i> Update Payment Status</span></div></div></div><div class="bo-alert warning" style="margin-top: 12px"><i class="fas fa-exclamation-triangle"></i><span><strong>DOKUMEN LENGKAP.</strong> CSR Number dan invoice sudah terbit untuk transaksi ini.</span></div></div></div></div>
-            <div class="img-caption">
-              <strong>Gambar 4.4:</strong> Keadaan setelah penanganan berhasil —
-              CSR Number dan invoice sudah terbit dan seluruh berkas siap
-              diunduh.
-            </div>
+          <div class="callout callout-success-custom">
+            <div class="callout-title">✅ Selesai kalau</div>
+            <p>
+              Angka <strong>CSR No</strong> dan <strong>Nomor Invoice</strong>
+              sudah terisi di kartu <strong>Informasi Pesanan</strong>, dan
+              kedua berkas bisa diunduh. Kalau salah satunya masih kosong,
+              ulangi langkahnya atau laporkan ke tim sistem.
+            </p>
           </div>
 
           <hr />
@@ -5586,7 +5593,7 @@
               style="width: 100%; height: auto; display: block; border: 1px solid var(--border); border-radius: 10px"
             />
             <div class="img-caption">
-              <strong>Gambar 4.5:</strong> Daftar transaksi yang tidak
+              <strong>Gambar 4.4:</strong> Daftar transaksi yang tidak
               ditemukan — <em>No transactions match these filters</em>.
               Periksa kembali filter yang aktif sebelum menyimpulkan
               transaksi hilang.
@@ -5748,6 +5755,19 @@
             e-ticket yang bisa diterbitkan.
           </p>
 
+          <div class="info-box info">
+            <i class="fas fa-route"></i>
+            <div>
+              <strong>Pada Fail Book tidak ada proses pembayaran sama
+              sekali.</strong> Alur booking tiket melalui ALVIS dan PTC selalu
+              membookingkan lebih dulu — baru setelah booking berhasil
+              dilanjutkan ke pembayaran. Kalau booking gagal, transaksi
+              dikembalikan ke halaman awal (search flight) sehingga
+              <strong>tidak mungkin ada status pembayaran</strong> di transaksi
+              ini.
+            </div>
+          </div>
+
           <div class="block-label"
             ><i class="fas fa-list"></i> Cara menangani</div
           >
@@ -5760,26 +5780,20 @@
               </p>
             </li>
             <li>
-              <strong>Cek apakah ada dana yang masuk</strong>
+              <strong>Tidak ada dana yang perlu dikembalikan</strong>
               <p>
-                Lihat kolom <strong>Payment Status</strong>. Kalau masih
-                <em>Waiting for Payment</em>, <em>Expired</em>, atau
-                <em>Canceled</em>, tidak ada dana yang perlu dikembalikan.
-              </p>
-            </li>
-            <li>
-              <strong>Kalau payment status-nya <em>Paid</em></strong>
-              <p>
-                Berarti ada dana yang masuk untuk transaksi yang gagal. Laporkan
-                ke tim finance untuk pengembalian dana, dengan menyebutkan kode
-                transaksi dan nominalnya.
+                Karena proses pembayaran belum pernah dimulai, tidak ada
+                tindakan <span class="ui-label">Update Payment Status</span>
+                yang perlu dijalankan — dan tidak perlu eskalasi ke tim
+                finance.
               </p>
             </li>
             <li>
               <strong>Beritahu tamu atau agen</strong>
               <p>
                 Sampaikan bahwa reservasi gagal dan belum ada tiket yang
-                terbit, lalu tawarkan booking ulang.
+                terbit. Tamu atau agen perlu melakukan booking ulang dari awal
+                (kembali ke halaman search flight).
               </p>
             </li>
             <li>
@@ -5796,8 +5810,8 @@
             <div>
               Untuk <strong>Fail Book</strong> tidak berlaku proses
               <em>issued manual</em> seperti pada Fail Issued — memang tidak
-              ada tiket yang bisa diterbitkan. Yang perlu dipastikan hanya satu:
-              tidak ada dana tertinggal pada transaksi yang gagal.
+              ada tiket yang bisa diterbitkan, dan tidak ada pembayaran yang
+              perlu dikembalikan.
             </div>
           </div>
         </section>
@@ -5905,6 +5919,11 @@
                 <td>
                   Pembayaran belum selesai, transaksi tidak ditemukan
                 </td>
+                <td>≤ 1 hari kerja</td>
+                <td>Tim support</td>
+              </tr>
+              <tr>
+                <td>Reservasi gagal (Fail Book)</td>
                 <td>≤ 1 hari kerja</td>
                 <td>Tim support</td>
               </tr>
@@ -6235,7 +6254,9 @@
                 <td><strong>Fail Book</strong></td>
                 <td>
                   Reservasi gagal dibuat — kursi tidak berhasil diamankan, jadi
-                  tidak ada e-ticket yang terbit.
+                  tidak ada e-ticket yang terbit. Booking gagal terjadi
+                  sebelum pembayaran, sehingga tidak ada proses pembayaran di
+                  transaksi ini.
                 </td>
               </tr>
               <tr>
