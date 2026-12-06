@@ -5400,6 +5400,9 @@
                 <strong>CSR NUMBER REQUIRED</strong> hilang, dan kolom
                 <strong>Nomor Invoice</strong> bisa diisi. Kalau tetap kosong,
                 laporkan ke tim sistem dengan Order No dan waktu percobaan.
+                Setiap kegagalan pembuatan CSR juga dikirim lewat email
+                notifikasi <em>Gagal Generate CSR</em> — lihat
+                <a href="#gambar-5-2">Gambar 5.2</a>.
               </p>
             </li>
           </ol>
@@ -5866,6 +5869,10 @@
                 perlu menghubungi tamu lagi. Yang perlu dilakukan adalah
                 memastikan kasus ini tercatat dan diinformasikan ke admin
                 serta tim terkait, agar penyebab kegagalannya dapat dipantau.
+                Email notifikasi
+                <em>gagal booking</em> yang dikirim otomatis ke tim terkait
+                menjadi laporan resmi kasus ini — lihat
+                <a href="#gambar-5-3">Gambar 5.3</a>.
               </p>
             </li>
             <li>
@@ -5935,10 +5942,37 @@
                   Ikuti <a href="#bab4-4">section 4.4</a>: Generate Invoice
                 </td>
               </tr>
+              <tr>
+                <td>
+                  <strong>Gagal generate CSR</strong>
+                </td>
+                <td>
+                  Transaksi sudah <code>Issued</code>, tetapi pembuatan CSR
+                  Number gagal
+                </td>
+                <td>
+                  Ikuti <a href="#bab4-3">section 4.3</a>: Set CSR atau Create
+                  CSR
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Gagal booking</strong>
+                </td>
+                <td>
+                  Booking gagal — status <code>Fail Book</code>. Email ini yang
+                  menjadi laporan resmi kegagalan ke tim terkait
+                </td>
+                <td>
+                  Ikuti <a href="#bab4-9">section 4.9</a>: pastikan penyebabnya
+                  terpantau
+                </td>
+              </tr>
             </tbody>
           </table>
 
           <div
+            id="gambar-5-1"
             class="img-container"
             style="
               max-width: 720px;
@@ -5956,6 +5990,54 @@
           <div class="img-caption">
             <strong>Gambar 5.1:</strong> Contoh email notifikasi
             <em>Fail Issued</em> yang diterima tim support.
+          </div>
+
+          <div
+            id="gambar-5-2"
+            class="img-container"
+            style="
+              max-width: 560px;
+              margin: 1.5rem auto;
+              background: var(--bg);
+              border: 1px solid var(--border);
+            "
+          >
+            <img
+              src="https://firebasestorage.googleapis.com/v0/b/dev-alvis.appspot.com/o/documentation%2Fmanual-book-bo-product-v2%2Femail%20failed%20csr.png?alt=media&token=ccfb5f0f-9b08-49c9-a69e-3522a5381817"
+              alt="Email Gagal Generate CSR"
+              style="width: 100%; height: auto; display: block"
+            />
+          </div>
+          <div class="img-caption">
+            <strong>Gambar 5.2:</strong> Email notifikasi
+            <em>Gagal Generate CSR</em> — “Cash Receipt Number Generation
+            Failed”. Isinya ringkasan booking (nama pelanggan, nomor
+            referensi, jumlah tamu, tanggal booking, kanal pembayaran,
+            nominal) dan <strong>CSR Status: FAILED</strong>.
+          </div>
+
+          <div
+            id="gambar-5-3"
+            class="img-container"
+            style="
+              max-width: 560px;
+              margin: 1.5rem auto;
+              background: var(--bg);
+              border: 1px solid var(--border);
+            "
+          >
+            <img
+              src="https://firebasestorage.googleapis.com/v0/b/dev-alvis.appspot.com/o/documentation%2Fmanual-book-bo-product-v2%2Femail%20failed%20book.png?alt=media&token=f3b8f2f6-b511-46df-aadb-f983afa0ab0e"
+              alt="Email Gagal Booking"
+              style="width: 100%; height: auto; display: block"
+            />
+          </div>
+          <div class="img-caption">
+            <strong>Gambar 5.3:</strong> Email notifikasi
+            <em>Gagal Booking</em> — “The following flight booking has failed”.
+            Isinya data booking (nomor tamu, tanggal booking, status
+            <strong>FAILED</strong>) dan informasi penerbangan. Email ini
+            menjadi laporan resmi kegagalan booking ke tim terkait.
           </div>
 
           <h3 id="bab5-1">
@@ -5976,7 +6058,12 @@
                 <td>Tim support</td>
               </tr>
               <tr>
-                <td>CSR atau invoice tidak terbit</td>
+                <td>CSR Number tidak terbit</td>
+                <td><strong>≤ 30 menit</strong></td>
+                <td>Tim support</td>
+              </tr>
+              <tr>
+                <td>Invoice tidak terbit</td>
                 <td><strong>≤ 30 menit</strong></td>
                 <td>Tim support</td>
               </tr>
