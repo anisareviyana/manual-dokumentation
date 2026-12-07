@@ -4300,7 +4300,9 @@
             berstatus <em>Paid</em> lebih dulu, baru tiket bisa berstatus
             <em>Issuing Process</em> dan akhirnya <em>Issued</em>. Jadi status
             <em>Issued</em> tidak mungkin muncul pada transaksi yang
-            pembayarannya belum terkonfirmasi.
+            pembayarannya belum terkonfirmasi. Penerbitan tiket juga tidak
+            perlu menunggu CSR Number dan invoice — keduanya dibuat setelah
+            tiket terbit.
           </p>
 
           <div class="block-label"
@@ -4343,7 +4345,9 @@
                 <td><code>Issuing Process</code></td>
                 <td>
                   Pembayaran sudah masuk dan sistem sedang memproses
-                  penerbitan e-ticket ke maskapai
+                  penerbitan e-ticket ke maskapai. Proses penerbitan tiket ini
+                  tidak perlu menunggu CSR Number dan invoice — keduanya dibuat
+                  setelah tiket terbit
                 </td>
                 <td>
                   Pantau. Bila berubah menjadi <em>Fail Issued</em>, tangani
@@ -4968,7 +4972,9 @@
             <em>Issued</em>. Status <em>waiting for confirmation</em> berarti
             pembayaran sudah masuk, tetapi belum terkonfirmasi — admin
             menunggu konfirmasi dari sistem pembayaran, dan tiket belum
-            diproses penerbitannya.
+            diproses penerbitannya. Penerbitan tiket tidak menunggu
+            CSR Number dan invoice; kedua dokumen itu dibuat setelah tiket
+            terbit.
           </p>
         </section>
 
@@ -5169,7 +5175,11 @@
             Issue &amp; Sync</em> dan <em>Opsi 2: Refund Transaksi</em>.
             Jalankan Opsi 1 lebih dulu. Opsi 2 — yaitu pengembalian dana —
             dipakai apabila kasus gagal terbit ini tidak dapat ditangani oleh
-            tim.
+            tim. Catat: penerbitan tiket tidak perlu menunggu CSR Number dan
+            invoice — dokumen-dokumen itu dibuat setelah tiket terbit, sehingga
+            keduanya ditangani terpisah di
+            <a href="#bab4-3">section 4.3</a> dan
+            <a href="#bab4-4">section 4.4</a>.
           </p>
           <ol class="step-list">
             <li>
