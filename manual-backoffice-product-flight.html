@@ -4296,9 +4296,11 @@
             Setiap transaksi punya <strong>dua status</strong> yang dibaca
             terpisah: <strong>Status</strong> untuk siklus booking dan
             penerbitan tiket, serta <strong>Payment Status</strong> untuk
-            siklus pembayaran. Membaca keduanya wajib — satu transaksi bisa
-            berstatus <em>Issued</em> (tiket sudah terbit) tetapi pembayarannya
-            masih <em>Waiting for Confirmation</em>.
+            siklus pembayaran. Keduanya berjalan berurutan — pembayaran harus
+            berstatus <em>Paid</em> lebih dulu, baru tiket bisa berstatus
+            <em>Issuing Process</em> dan akhirnya <em>Issued</em>. Jadi status
+            <em>Issued</em> tidak mungkin muncul pada transaksi yang
+            pembayarannya belum terkonfirmasi.
           </p>
 
           <div class="block-label"
@@ -4384,7 +4386,7 @@
               <tr>
                 <td><code>Fail Issued</code></td>
                 <td>
-                  Reservasi atau pembayaran sempat tercatat, tetapi sistem gagal
+                  Pembayaran sudah berhasil terkonfirmasi, tetapi sistem gagal
                   menerbitkan e-ticket
                 </td>
                 <td>
@@ -4961,10 +4963,12 @@
           <p>
             Riwayat status pembayaran pada nomor 8 biasanya membaca seperti
             ini: <code>WAITING FOR PAYMENT</code> → <code>WAITING FOR
-            CONFIRMATION</code> → <code>PAID</code>. Status
-            <em>waiting for confirmation</em> berarti pembayaran sudah masuk,
-            tetapi belum terkonfirmasi —
-            admin menunggu konfirmasi dari sistem pembayaran.
+            CONFIRMATION</code> → <code>PAID</code>. Setelah <code>PAID</code>
+            barulah tiket masuk ke <em>Issuing Process</em> lalu
+            <em>Issued</em>. Status <em>waiting for confirmation</em> berarti
+            pembayaran sudah masuk, tetapi belum terkonfirmasi — admin
+            menunggu konfirmasi dari sistem pembayaran, dan tiket belum
+            diproses penerbitannya.
           </p>
         </section>
 
@@ -6426,8 +6430,8 @@
               <tr>
                 <td><strong>Fail Issued</strong></td>
                 <td>
-                  Reservasi atau pembayaran sempat tercatat, tetapi e-ticket
-                  gagal diterbitkan — biasanya memicu issued manual dan refund.
+                  Pembayaran sudah berhasil terkonfirmasi, tetapi e-ticket gagal
+                  diterbitkan — biasanya memicu issued manual dan refund.
                 </td>
               </tr>
               <tr>
