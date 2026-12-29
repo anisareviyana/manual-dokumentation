@@ -5044,10 +5044,32 @@
                 </li>
                 <li>
                   <strong>Supplier Airline</strong> — data supplier maskapai
-                  yang menangani penerbitan tiket, tampil di bagian
-                  <strong>Detail Perjalanan</strong>.
+                  yang menangani penerbitan tiket, tampil sebagai
+                  <strong>Vendor</strong> di bawah nama maskapai pada tabel
+                  <strong>Detail Perjalanan</strong> (contoh:
+                  <em>Vendor: 8B</em>, <em>Vendor: QG</em>).
                 </li>
               </ul>
+            </div>
+          </div>
+
+          <div
+            id="gambar-3-3b"
+            class="img-container"
+            style="max-width: 980px; margin: 1.5rem auto"
+          >
+            <img
+              src="https://firebasestorage.googleapis.com/v0/b/dev-alvis.appspot.com/o/documentation%2Fmanual-book-bo-product-v2%2Fdetail%20transaksi%20dengan%20penambahan%20data%20va%20number%20dan%20supplier.png?alt=media&token=d8f9d631-2662-452f-b231-762236514153"
+              alt="Halaman detail transaksi dengan data Nomor VA dan supplier airline"
+              style="width: 100%; height: auto; display: block; border: 1px solid var(--border); border-radius: 10px"
+            />
+            <div class="img-caption">
+              <strong>Gambar 3.3b:</strong> Halaman detail transaksi setelah
+              penambahan data v2 — <strong>Nomor VA</strong> tampil di kartu
+              <strong>Detail Pembayaran &amp; Kontak</strong>, sedangkan data
+              supplier airline tampil sebagai <strong>Vendor</strong> di bawah
+              nama maskapai pada tabel <strong>Detail Perjalanan</strong>
+              (ditandai panah merah).
             </div>
           </div>
 
@@ -5082,36 +5104,79 @@
           </h3>
           <p>
             Dashboard modul Flight kini menampilkan <strong>kartu-kartu
-            transaksi yang memerlukan penanganan tim support</strong>. Kartu
-            ini merangkum transaksi bermasalah yang masih terbuka, sehingga
-            tim support bisa langsung melihat mana yang perlu ditangani tanpa
-            harus mencari satu per satu di daftar transaksi.
+            transaksi yang memerlukan penanganan tim support</strong> pada
+            bagian <strong>Failed Ticketing (Paid)</strong>. Kartu ini
+            merangkum transaksi yang tiketnya gagal terbit padahal
+            pembayarannya sudah <code>Paid</code>, sehingga tim support bisa
+            langsung melihat mana yang perlu ditangani tanpa harus mencari
+            satu per satu di daftar transaksi.
           </p>
 
-          <div class="status-cards">
-            <div class="status-card danger">
-              <div class="card-icon"><i class="fas fa-plane-circle-xmark"></i></div>
-              <strong>Perlu penanganan</strong>
-              <p>
-                Transaksi flight yang sedang bermasalah dan masih menunggu
-                tindakan tim support
-              </p>
-            </div>
-            <div class="status-card pending">
-              <div class="card-icon"><i class="fas fa-hourglass-half"></i></div>
-              <strong>Masih diproses</strong>
-              <p>
-                Transaksi yang sudah ditangani tetapi hasilnya belum berubah
-              </p>
-            </div>
-            <div class="status-card success">
-              <div class="card-icon"><i class="fas fa-circle-check"></i></div>
-              <strong>Selesai ditangani</strong>
-              <p>
-                Transaksi yang masalahnya sudah teratasi dan keluar dari kartu
-              </p>
+          <div
+            id="gambar-3-5"
+            class="img-container"
+            style="max-width: 980px; margin: 1.5rem auto"
+          >
+            <img
+              src="https://firebasestorage.googleapis.com/v0/b/dev-alvis.appspot.com/o/documentation%2Fmanual-book-bo-product-v2%2Fdashboard%20dengan%20card%20transaksi%20failed.png?alt=media&token=5b83b6ab-32e9-4f8d-9a18-455a514510c8"
+              alt="Dashboard Flight dengan kartu Failed Ticketing (Paid)"
+              style="width: 100%; height: auto; display: block; border: 1px solid var(--border); border-radius: 10px"
+            />
+            <div class="img-caption">
+              <strong>Gambar 3.5:</strong> Bagian
+              <strong>Failed Ticketing (Paid)</strong> di atas Dashboard
+              Flight. Angka di sebelah judul (contoh: <em>2 pending</em>)
+              menunjukkan jumlah transaksi yang masih menunggu penanganan,
+              sedangkan <strong>View All</strong> membuka seluruh daftarnya.
             </div>
           </div>
+
+          <div class="block-label"
+            ><i class="fas fa-layer-group"></i> Isi setiap kartu</div
+          >
+          <table class="matrix">
+            <thead>
+              <tr>
+                <th style="width: 30%">Bagian kartu</th>
+                <th>Keterangan</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Header</strong></td>
+                <td>
+                  Judul <strong>Failed Ticketing (Paid)</strong>, jumlah
+                  transaksi yang masih menunggu (misalnya
+                  <em>2 pending</em>), dan tautan
+                  <strong>View All</strong> untuk membuka daftar lengkap
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Data transaksi</strong></td>
+                <td>
+                  <strong>Order No</strong>, <strong>Book Code</strong>,
+                  <strong>Source</strong> (contoh: PTC), <strong>Airline</strong>,
+                  <strong>Customer</strong>, dan <strong>Time limit</strong>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Badge status</strong></td>
+                <td>
+                  <strong>Failed to Issue</strong> (merah) — tiket gagal
+                  terbit; <strong>Paid</strong> (hijau) — pembayaran sudah
+                  lunas
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Tombol</strong></td>
+                <td>
+                  <span class="ui-label">Sync</span> — menarik status tiket
+                  terbaru dari KATRINA; <span class="ui-label">Detail</span> —
+                  membuka halaman detail transaksi
+                </td>
+              </tr>
+            </tbody>
+          </table>
 
           <div class="block-label"
             ><i class="fas fa-list"></i> Cara memakai kartu penanganan</div
@@ -5120,42 +5185,43 @@
             <li>
               <strong>Buka Dashboard modul Flight</strong>
               <p>
-                Kartu-kartu penanganan tampil di area dashboard, di samping
-                ringkasan transaksi.
+                Kartu-kartu penanganan tampil di bagian paling atas dashboard,
+                di atas ringkasan transaksi.
               </p>
             </li>
             <li>
-              <strong>Pilih kartu yang sesuai</strong>
+              <strong>Lihat transaksi yang masih menunggu</strong>
               <p>
-                Setiap kartu mewakili kelompok transaksi yang memerlukan
-                penanganan tim support. Angka pada kartu menunjukkan jumlah
-                transaksi yang masih terbuka.
+                Setiap kartu menampilkan satu transaksi bermasalah beserta
+                data pemesanan dan statusnya. Jumlah di samping judul
+                <strong>Failed Ticketing (Paid)</strong> menunjukkan berapa
+                transaksi yang masih perlu ditangani.
               </p>
             </li>
             <li>
-              <strong>Klik kartu untuk membuka daftar transaksinya</strong>
+              <strong>Klik <span class="ui-label">Sync</span> untuk mencoba ulang</strong>
               <p>
-                Daftar yang tampil sudah terfilter sesuai kartu yang dipilih.
-                Klik ikon <strong>mata</strong> di ujung baris untuk membuka
-                halaman detail transaksi.
+                Bila tiket gagal terbit, coba <strong>Sync</strong> langsung
+                dari kartu untuk menarik status terbaru dari KATRINA. Alur
+                lengkapnya ada di <a href="#bab4-2">section 4.2</a>.
               </p>
             </li>
             <li>
-              <strong>Tangani sesuai jenis kendalanya</strong>
+              <strong>Klik <span class="ui-label">Detail</span> untuk membuka halaman detail</strong>
               <p>
-                Ikuti langkah pada <a href="#bab4">Bab 4</a> sesuai status
-                transaksi. Bila transaksi tidak dapat ditangani admin, kirim
-                email ke tim PATSY melalui tombol
-                <span class="ui-label">Send Email to PATSY</span> — lihat
-                <a href="#bab4-10">section 4.10</a>.
+                Halaman detail transaksi menampilkan seluruh informasi dan
+                tombol tindakan lainnya (<a href="#bab3-4">section 3.4</a>).
+                Bila transaksi tidak dapat ditangani admin, kirim email ke tim
+                PATSY melalui <span class="ui-label">Send Email to PATSY</span>
+                — lihat <a href="#bab4-10">section 4.10</a>.
               </p>
             </li>
             <li>
               <strong>Pastikan kartu berkurang</strong>
               <p>
-                Setelah transaksi selesai ditangani, transaksi tersebut
-                keluar dari kartu penanganan. Kalau masih muncul, periksa
-                ulang status transaksinya.
+                Setelah transaksi selesai ditangani, transaksi tersebut keluar
+                dari kartu <strong>Failed Ticketing (Paid)</strong>. Kalau
+                masih muncul, periksa ulang status transaksinya.
               </p>
             </li>
           </ol>
@@ -5165,8 +5231,9 @@
             <div>
               Kartu penanganan hanya <strong>penunjuk jalan</strong> — semua
               tombol tindakan tetap berada di halaman detail transaksi
-              (<a href="#bab3-4">section 3.4</a>). Kartu ini memudahkan admin
-              dan tim support mengetahui transaksi mana yang harus didahulukan.
+              (<a href="#bab3-4">section 3.4</a>). Tautan
+              <strong>View All</strong> di pojok kanan header membuka daftar
+              lengkap transaksi yang masuk ke kartu ini.
             </div>
           </div>
         </section>
