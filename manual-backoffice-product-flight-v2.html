@@ -4948,9 +4948,10 @@
                   <strong>Detail Pembayaran &amp; Kontak</strong>
                 </td>
                 <td>
-                  Referensi dan batas pembayaran, status pembayaran, total
-                  biaya, <strong>nomor virtual account (VA Number)</strong>,
-                  nama customer, employee/booker, dan branch
+                  Referensi dan batas pembayaran, metode pembayaran, status
+                  pembayaran, total biaya,
+                  <strong>nomor virtual account (Nomor VA)</strong>, nama
+                  customer, employee/booker, dan branch
                 </td>
                 <td>
                   Tempat tombol <strong>Update Payment Status</strong> —
@@ -5033,10 +5034,12 @@
               <strong>Data baru di halaman detail (v2):</strong>
               <ul style="margin: 8px 0 0; padding-left: 20px">
                 <li>
-                  <strong>VA Number</strong> — nomor virtual account milik
-                  transaksi, tampil di kartu
-                  <strong>Detail Pembayaran &amp; Kontak</strong>. Dipakai
-                  untuk mengecek nomor rekening tujuan yang diberikan ke tamu
+                  <strong>Nomor VA (VA Number)</strong> — nomor virtual account
+                  milik transaksi, tampil di kartu
+                  <strong>Detail Pembayaran &amp; Kontak</strong> bersama
+                  kolom <strong>Metode Pembayaran</strong> (misalnya
+                  <em>BNI Virtual Account - Fix Bill SIT</em>). Dipakai untuk
+                  mengecek nomor rekening tujuan yang diberikan ke tamu
                   (Virtual Account BCA atau Virtual Account BNI).
                 </li>
                 <li>
@@ -6172,17 +6175,32 @@
             <li>
               <strong>Klik <span class="ui-label">Send Email to PATSY</span></strong>
               <p>
-                Tombol tersedia di halaman detail transaksi. Tombol ini
-                menyiapkan email ke tim PATSY yang berisi informasi transaksi
-                yang perlu tindak lanjut.
+                Tombol berada di bagian bawah kartu
+                <strong>Informasi Pesanan</strong>, di samping tombol
+                <span class="ui-label">Sync</span> pada halaman detail
+                transaksi.
               </p>
             </li>
             <li>
-              <strong>Periksa lalu kirim email</strong>
+              <strong>Isi catatan (Note) lalu kirim</strong>
               <p>
-                Pastikan kode transaksi, nama tamu, dan ringkasan kendala sudah
-                benar, lalu kirim. Sistem mengirim email ke tim PATSY dan
-                mencatat pengiriman sebagai bagian dari penanganan transaksi.
+                Pop up <strong>Send Email to PATSY</strong> akan muncul. Tulis
+                catatan pada kolom <strong>Note</strong> (wajib diisi, maksimal
+                2000 karakter) — misalnya
+                <em>“Seat habis, tawarkan flight lain atau refund”</em> — lalu
+                klik <span class="ui-label">Send</span>. Tautan ke halaman
+                detail transaksi otomatis disertakan di dalam email.
+              </p>
+            </li>
+            <li>
+              <strong>Pastikan tim PATSY menerima email</strong>
+              <p>
+                Email yang diterima tim PATSY berjudul <em>Very Important</em>
+                dan berisi data transaksi (Order No, Booking Status, Booking
+                Time Limit, Payment Status, Payment Time Limit, Route, Total
+                Pax, Total Price, <strong>Sent By</strong>, dan
+                <strong>Note</strong>) serta tombol
+                <span class="ui-label">View Transaction Detail</span>.
               </p>
             </li>
             <li>
@@ -6193,6 +6211,65 @@
               </p>
             </li>
           </ol>
+
+          <div
+            id="gambar-4-10a"
+            class="img-container"
+            style="max-width: 980px; margin: 1.5rem auto"
+          >
+            <img
+              src="https://firebasestorage.googleapis.com/v0/b/dev-alvis.appspot.com/o/documentation%2Fmanual-book-bo-product-v2%2Fsent%20emain%20to%20patsy%20-%20button.png?alt=media&token=8c8ed2d7-d5a5-4db6-92bf-ff4f84dc961d"
+              alt="Tombol Send Email to PATSY di halaman detail transaksi"
+              style="width: 100%; height: auto; display: block; border: 1px solid var(--border); border-radius: 10px"
+            />
+            <div class="img-caption">
+              <strong>Gambar 4.10a:</strong> Tombol
+              <strong>Send Email to PATSY</strong> di bagian bawah kartu
+              <strong>Informasi Pesanan</strong>, di samping tombol
+              <strong>Sync</strong>. Kartu <strong>Detail Pembayaran &amp;
+              Kontak</strong> di sebelahnya menampilkan metode pembayaran
+              (contoh: <em>BNI Virtual Account</em>) dan <strong>Nomor VA</strong>.
+            </div>
+          </div>
+
+          <div
+            id="gambar-4-10b"
+            class="img-container"
+            style="max-width: 460px; margin: 1.5rem auto"
+          >
+            <img
+              src="https://firebasestorage.googleapis.com/v0/b/dev-alvis.appspot.com/o/documentation%2Fmanual-book-bo-product-v2%2Fsent%20emain%20to%20patsy%20-%20pop%20up%20note.png?alt=media&token=088b1502-46b4-4586-ace8-d9efff5c7eeb"
+              alt="Pop up Send Email to PATSY"
+              style="width: 100%; height: auto; display: block"
+            />
+            <div class="img-caption">
+              <strong>Gambar 4.10b:</strong> Pop up
+              <strong>Send Email to PATSY</strong>. Admin mengisi kolom
+              <strong>Note</strong> (wajib, maksimal 2000 karakter), lalu
+              menekan <strong>Send</strong>. Tautan ke halaman detail transaksi
+              otomatis disertakan dalam email.
+            </div>
+          </div>
+
+          <div
+            id="gambar-4-10c"
+            class="img-container"
+            style="max-width: 520px; margin: 1.5rem auto"
+          >
+            <img
+              src="https://firebasestorage.googleapis.com/v0/b/dev-alvis.appspot.com/o/documentation%2Fmanual-book-bo-product-v2%2Fsent%20emain%20to%20patsy%20-%20email.png?alt=media&token=719d2444-5cbe-4c62-a7bc-1249c45493f9"
+              alt="Email yang diterima tim PATSY"
+              style="width: 100%; height: auto; display: block"
+            />
+            <div class="img-caption">
+              <strong>Gambar 4.10c:</strong> Contoh email yang diterima tim
+              PATSY — <em>Very Important</em>, berisi ringkasan transaksi,
+              alamat pengirim (<strong>Sent By</strong>), isi
+              <strong>Note</strong>, dan tombol
+              <strong>View Transaction Detail</strong> untuk membuka halaman
+              detail transaksi.
+            </div>
+          </div>
 
           <div class="info-box info">
             <i class="fas fa-paper-plane"></i>
