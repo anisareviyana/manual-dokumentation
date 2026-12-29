@@ -5352,7 +5352,7 @@
           </h3>
           <div class="howto-head">
             <span class="bo-pill danger">Status: Issuing Process / Fail Issued</span>
-            <span class="bo-pill warning">Batas maksimal penanganan: 4 jam</span>
+            <span class="bo-pill warning">Durasi penerbitan: 4 jam (default) / 12 jam (22:00–08:00)</span>
           </div>
           <p>
             <strong>Kapan muncul:</strong> tiket sedang diproses penerbitannya
@@ -5366,14 +5366,53 @@
           <div class="info-box warning">
             <i class="fas fa-clock"></i>
             <div>
-              <strong>4 jam adalah batas maksimal penanganan kasus
-              penerbitan tiket</strong>, bukan acuan waktu normal. Begitu
-              gagal issued terjadi, tim menjanjikan kepada tamu bahwa
-              masalahnya diselesaikan sebelum 4 jam. Karena itu kasus yang
-              masuk lewat email <em>Fail Issued</em> perlu segera ditangani,
-              tanpa menunggu jadwal monitoring harian.
+              <strong>Durasi penanganan penerbitan tiket kini mengikuti
+              setting sistem</strong>, bukan angka tetap 4 jam. Durasi yang
+              berlaku adalah durasi yang diinformasikan ke tamu sesuai
+              setting saat ini (lihat tabel di bawah). Kasus yang masuk lewat
+              email <em>Fail Issued</em> tetap perlu segera ditangani, tanpa
+              menunggu jadwal monitoring harian.
             </div>
           </div>
+
+          <div class="block-label"
+            ><i class="fas fa-sliders"></i> Setting durasi penerbitan tiket
+            saat ini</div
+          >
+          <table class="matrix">
+            <thead>
+              <tr>
+                <th style="width: 30%">Setting</th>
+                <th style="width: 26%">Nilai saat ini</th>
+                <th>Berlaku untuk</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <strong>Durasi default</strong> (<code>defaultDurationHours</code>)
+                </td>
+                <td><strong>4 jam</strong></td>
+                <td>Transaksi di luar jadwal khusus</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Jadwal khusus</strong> (<code>schedules</code>)
+                </td>
+                <td><strong>22:00–08:00 → 12 jam</strong></td>
+                <td>
+                  Transaksi pada rentang waktu <strong>22:00–08:00</strong>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <p>
+            Contoh nilai setting yang berlaku saat ini:
+            <code>{"defaultDurationHours": 4, "schedules": [{"startTime": "22:00", "endTime": "08:00", "durationHours": 12}]}</code>.
+            Setting dapat berubah sewaktu-waktu — selalu gunakan durasi
+            terbaru yang berlaku di sistem saat menangani kasus.
+          </p>
 
           <div
             class="img-container"
@@ -6399,8 +6438,9 @@
                 <td>
                   Transaksi sudah berstatus <code>Fail Issued</code> — tiket
                   gagal terbit. Email dikirim otomatis ke tim terkait agar
-                  dapat segera melakukan support. Janji ke tamu: diselesaikan
-                  sebelum 4 jam
+                  dapat segera melakukan support. Janji ke tamu mengikuti
+                  durasi penerbitan pada setting — saat ini default 4 jam,
+                  dan 12 jam untuk transaksi pukul 22:00–08:00
                 </td>
                 <td>
                   Ikuti <a href="#bab4-2">section 4.2</a>: Sync dulu, lalu
@@ -6548,7 +6588,10 @@
             <tbody>
               <tr>
                 <td>Tiket gagal terbit</td>
-                <td><strong>Maksimal 4 jam</strong></td>
+                <td>
+                  <strong>Sesuai setting durasi penerbitan</strong> — default
+                  4 jam; 22:00–08:00 = 12 jam
+                </td>
                 <td>Tim support</td>
               </tr>
               <tr>
@@ -6943,9 +6986,11 @@
             >
             <p>
               Prosesnya dilakukan KATRINA dan bergantung kebijakan maskapai
-              serta ketersediaan tiket. Selama status masih <em>proses
-              issued</em>, admin cukup memantau; hubungi KATRINA bila melewati
-              batas waktu yang disepakati.
+              serta ketersediaan tiket. Lama penerbitan yang diinformasikan
+              ke tamu mengikuti setting durasi penerbitan — saat ini default
+              4 jam, dan 12 jam untuk transaksi pukul 22:00–08:00. Selama
+              status masih <em>proses issued</em>, admin cukup memantau;
+              hubungi KATRINA bila melewati durasi tersebut.
             </p>
           </div>
 
@@ -7080,6 +7125,15 @@
                   Pembayaran sudah masuk dan sistem sedang memproses
                   penerbitan e-ticket ke maskapai. Status ini dipakai untuk
                   menginformasikan ke tamu bahwa tiket sedang diproses.
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Durasi Penerbitan</strong></td>
+                <td>
+                  Lama waktu penerbitan tiket yang diinformasikan ke tamu,
+                  diatur lewat setting sistem: <code>defaultDurationHours</code>
+                  (default 4 jam) dan <code>schedules</code> untuk rentang jam
+                  tertentu (saat ini 22:00–08:00 = 12 jam).
                 </td>
               </tr>
               <tr>
